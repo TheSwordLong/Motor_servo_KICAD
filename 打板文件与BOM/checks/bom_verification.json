@@ -1,5 +1,5 @@
 {
-  "workbook_preserved_byte_for_byte": true,
+  "workbook_preserved_byte_for_byte": false,
   "csvs_preserved_byte_for_byte": true,
   "detail_rows_checked_against_fresh_netlist": 276,
   "summary_groups_checked_against_detail": 70,
@@ -7,5 +7,18 @@
   "pcb_footprints": 200,
   "missing_MPN_groups": 28,
   "missing_LCSC_groups": 70,
-  "missing_Huaqiu_groups": 42
+  "missing_Huaqiu_groups": 42,
+  "display_annotation_update_20261029": {
+    "display_cells_updated": 45,
+    "summary_display_cells": 15,
+    "detail_display_cells": 30,
+    "all_other_cell_values_and_formulas_unchanged": true,
+    "cell_styles_unchanged": true,
+    "MPNs_and_quantities_unchanged": true,
+    "CSV_files_unchanged": true,
+    "print_pages": 2,
+    "print_visual_review_passed": true
+  },
+  "display_annotation_evidence": "BOM数值补充记录.json",
+  "netlist_check_note": "Original source values were verified against the netlist on 2026-10-28. The 2026-10-29 update only appends values from existing BOM descriptions to display labels; original MPNs and component quantities are unchanged."
 }

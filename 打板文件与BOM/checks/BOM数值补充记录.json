@@ -1,0 +1,426 @@
+{
+  "date": "2026-10-29",
+  "source_file": "GD32F303VET6_4Motor_Control_BOM_20261028.xlsx",
+  "original_sha256": "b000294d77d80c8f18c46c8dc65db5b44c8f8e0ac4e5523f1714641f1c18ea29",
+  "scope": "Only display/model column B; original manufacturer part numbers and quantities are retained.",
+  "value_source": "Existing BOM component descriptions, without inference from ambiguous part numbers.",
+  "changes": [
+    {
+      "sheet": "采购汇总",
+      "address": "B7",
+      "ref": "C1",
+      "source_value": "RVT1E471M0810",
+      "display_value": "RVT1E471M0810（470µF）",
+      "numeric_value": "470µF",
+      "evidence": "SMD Aluminum Electrolytic Capacitor AEC_D8X10.2MM_SM 470µF ±20% 25V Ф8.00 x 10.20mm 2000Hrs@105℃ 280mA"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B8",
+      "ref": "C5",
+      "source_value": "RVT1E221M0607",
+      "display_value": "RVT1E221M0607（220µF）",
+      "numeric_value": "220µF",
+      "evidence": "SMD Aluminum Electrolytic Capacitor AEC_D6.3X7.7MM_SM 220µF ±20% 25V Ф6.30 x 7.70mm 2000Hrs@105℃ 175mA"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B20",
+      "ref": "C64",
+      "source_value": "CC1206MKX7RDBB102",
+      "display_value": "CC1206MKX7RDBB102（1nF）",
+      "numeric_value": "1nF",
+      "evidence": "Chip Capacitor, 1 nF, 2000 V, 1206, 0.2"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B21",
+      "ref": "C66",
+      "source_value": "0603X106M100NT",
+      "display_value": "0603X106M100NT（10µF）",
+      "numeric_value": "10µF",
+      "evidence": "温度系数:X5R;精度:±20%;额定电压:10V;容值:10uF;"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B22",
+      "ref": "C67",
+      "source_value": "C1005X5R1H104K050BB",
+      "display_value": "C1005X5R1H104K050BB（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0402, 10 %"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B34",
+      "ref": "FB2",
+      "source_value": "UPZ1608E101-3R0TF",
+      "display_value": "UPZ1608E101-3R0TF（100Ω@100MHz）",
+      "numeric_value": "100Ω@100MHz",
+      "evidence": "多层片式铁氧体磁珠，100MHz，100Ω，±25%"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B39",
+      "ref": "L1",
+      "source_value": "SMMS0650-680M",
+      "display_value": "SMMS0650-680M（68µH）",
+      "numeric_value": "68µH",
+      "evidence": "电感值:68uH;精度:±20%;额定电流:1.5A;饱和电流(Isat):2A;"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B41",
+      "ref": "L5",
+      "source_value": "PCAQ2012B-900T040",
+      "display_value": "PCAQ2012B-900T040（90Ω@100MHz）",
+      "numeric_value": "90Ω@100MHz",
+      "evidence": "2线路共模扼流圈，90Ω@100MHz，400mA，50V"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B52",
+      "ref": "R27",
+      "source_value": "CRCW0603120RFKEA",
+      "display_value": "CRCW0603120RFKEA（120Ω）",
+      "numeric_value": "120Ω",
+      "evidence": "Chip SMD Resistors, 120 Ω, 100 mW, 1 %, Thick Film, 0603"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B54",
+      "ref": "R29, R30",
+      "source_value": "AF0603JR-0710KL",
+      "display_value": "AF0603JR-0710KL（10kΩ）",
+      "numeric_value": "10kΩ",
+      "evidence": "Chip SMD Resistors, 10 kΩ, 100 mW, 0.05, Thick Film, 0603"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B62",
+      "ref": "R59, R60",
+      "source_value": "RC0402FR-075K1L",
+      "display_value": "RC0402FR-075K1L（5.1kΩ）",
+      "numeric_value": "5.1kΩ",
+      "evidence": "Chip SMD Resistors, 5.1 kΩ, 62.5 mW, 0.01, Thick Film, 0402"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B63",
+      "ref": "R63, R64",
+      "source_value": "0402WGF220JTCE",
+      "display_value": "0402WGF220JTCE（22Ω）",
+      "numeric_value": "22Ω",
+      "evidence": "Chip Resistors 0402 22Ω ±1% 1/16W ±100ppm/℃"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B64",
+      "ref": "R65",
+      "source_value": "0402WGF1001TCE",
+      "display_value": "0402WGF1001TCE（1kΩ）",
+      "numeric_value": "1kΩ",
+      "evidence": "Chip Resistors 0402 1KΩ ±1% 1/16W ±100ppm/℃"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B75",
+      "ref": "Y1",
+      "source_value": "TAXM8M4RDBCCT2T",
+      "display_value": "TAXM8M4RDBCCT2T（8MHz）",
+      "numeric_value": "8MHz",
+      "evidence": "Passive Crystal Oscillators, 8 MHz, SMD3225-4P"
+    },
+    {
+      "sheet": "采购汇总",
+      "address": "B76",
+      "ref": "Y2",
+      "source_value": "XKXGI-SUA-32.768K",
+      "display_value": "XKXGI-SUA-32.768K（32.768kHz）",
+      "numeric_value": "32.768kHz",
+      "evidence": "Passive Crystal Oscillators, 32.768 kHz, SMD3215_2P"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B8",
+      "ref": "C1",
+      "source_value": "RVT1E471M0810",
+      "display_value": "RVT1E471M0810（470µF）",
+      "numeric_value": "470µF",
+      "evidence": "SMD Aluminum Electrolytic Capacitor AEC_D8X10.2MM_SM 470µF ±20% 25V Ф8.00 x 10.20mm 2000Hrs@105℃ 280mA"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B12",
+      "ref": "C5",
+      "source_value": "RVT1E221M0607",
+      "display_value": "RVT1E221M0607（220µF）",
+      "numeric_value": "220µF",
+      "evidence": "SMD Aluminum Electrolytic Capacitor AEC_D6.3X7.7MM_SM 220µF ±20% 25V Ф6.30 x 7.70mm 2000Hrs@105℃ 175mA"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B26",
+      "ref": "C19",
+      "source_value": "CC0603KRX7R9BB104",
+      "display_value": "CC0603KRX7R9BB104（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 0.1"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B50",
+      "ref": "C43",
+      "source_value": "0603B104K500CT",
+      "display_value": "0603B104K500CT（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B51",
+      "ref": "C44",
+      "source_value": "0603B104K500CT",
+      "display_value": "0603B104K500CT（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B52",
+      "ref": "C45",
+      "source_value": "0603B104K500CT",
+      "display_value": "0603B104K500CT（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B53",
+      "ref": "C46",
+      "source_value": "0603B104K500CT",
+      "display_value": "0603B104K500CT（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B54",
+      "ref": "C47",
+      "source_value": "0603B104K500CT",
+      "display_value": "0603B104K500CT（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B71",
+      "ref": "C64",
+      "source_value": "CC1206MKX7RDBB102",
+      "display_value": "CC1206MKX7RDBB102（1nF）",
+      "numeric_value": "1nF",
+      "evidence": "Chip Capacitor, 1 nF, 2000 V, 1206, 0.2"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B73",
+      "ref": "C66",
+      "source_value": "0603X106M100NT",
+      "display_value": "0603X106M100NT（10µF）",
+      "numeric_value": "10µF",
+      "evidence": "温度系数:X5R;精度:±20%;额定电压:10V;容值:10uF;"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B74",
+      "ref": "C67",
+      "source_value": "C1005X5R1H104K050BB",
+      "display_value": "C1005X5R1H104K050BB（100nF）",
+      "numeric_value": "100nF",
+      "evidence": "Chip Capacitor, 100 nF, 50 V, 0402, 10 %"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B107",
+      "ref": "FB1",
+      "source_value": "BLM18AG601SN1D",
+      "display_value": "BLM18AG601SN1D（600Ω）",
+      "numeric_value": "600Ω",
+      "evidence": "FERRITE CHIP 600 OHM 500MA 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B108",
+      "ref": "FB2",
+      "source_value": "UPZ1608E101-3R0TF",
+      "display_value": "UPZ1608E101-3R0TF（100Ω@100MHz）",
+      "numeric_value": "100Ω@100MHz",
+      "evidence": "多层片式铁氧体磁珠，100MHz，100Ω，±25%"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B124",
+      "ref": "L1",
+      "source_value": "SMMS0650-680M",
+      "display_value": "SMMS0650-680M（68µH）",
+      "numeric_value": "68µH",
+      "evidence": "电感值:68uH;精度:±20%;额定电流:1.5A;饱和电流(Isat):2A;"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B127",
+      "ref": "L4",
+      "source_value": "PCAQ2012B-900T040",
+      "display_value": "PCAQ2012B-900T040（90Ω@100MHz）",
+      "numeric_value": "90Ω@100MHz",
+      "evidence": "2线路共模扼流圈，90Ω@100MHz，400mA，50V"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B128",
+      "ref": "L5",
+      "source_value": "PCAQ2012B-900T040",
+      "display_value": "PCAQ2012B-900T040（90Ω@100MHz）",
+      "numeric_value": "90Ω@100MHz",
+      "evidence": "2线路共模扼流圈，90Ω@100MHz，400mA，50V"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B145",
+      "ref": "R12",
+      "source_value": "0603WAF1003T5E",
+      "display_value": "0603WAF1003T5E（100kΩ）",
+      "numeric_value": "100kΩ",
+      "evidence": "Chip Resistors 0603 100KΩ ±1% 1/10W ±100ppm/℃"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B146",
+      "ref": "R13",
+      "source_value": "RK73H1JTTD1804F",
+      "display_value": "RK73H1JTTD1804F（1.8MΩ）",
+      "numeric_value": "1.8MΩ",
+      "evidence": "Chip SMD Resistors, 1.8 MΩ, 100 mW, 1 %, Thick Film, 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B154",
+      "ref": "R21",
+      "source_value": "0603WAF1200T5E",
+      "display_value": "0603WAF1200T5E（120Ω）",
+      "numeric_value": "120Ω",
+      "evidence": "Chip Resistors 0603 120Ω ±1% 1/10W ±100ppm/℃"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B160",
+      "ref": "R27",
+      "source_value": "CRCW0603120RFKEA",
+      "display_value": "CRCW0603120RFKEA（120Ω）",
+      "numeric_value": "120Ω",
+      "evidence": "Chip SMD Resistors, 120 Ω, 100 mW, 1 %, Thick Film, 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B162",
+      "ref": "R29",
+      "source_value": "AF0603JR-0710KL",
+      "display_value": "AF0603JR-0710KL（10kΩ）",
+      "numeric_value": "10kΩ",
+      "evidence": "Chip SMD Resistors, 10 kΩ, 100 mW, 0.05, Thick Film, 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B163",
+      "ref": "R30",
+      "source_value": "AF0603JR-0710KL",
+      "display_value": "AF0603JR-0710KL（10kΩ）",
+      "numeric_value": "10kΩ",
+      "evidence": "Chip SMD Resistors, 10 kΩ, 100 mW, 0.05, Thick Film, 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B188",
+      "ref": "R55",
+      "source_value": "RC0603JR-130RL",
+      "display_value": "RC0603JR-130RL（0Ω）",
+      "numeric_value": "0Ω",
+      "evidence": "Chip SMD Resistors, 0 Ω, 100 mW, 0.05, Thick Film, 0603"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B192",
+      "ref": "R59",
+      "source_value": "RC0402FR-075K1L",
+      "display_value": "RC0402FR-075K1L（5.1kΩ）",
+      "numeric_value": "5.1kΩ",
+      "evidence": "Chip SMD Resistors, 5.1 kΩ, 62.5 mW, 0.01, Thick Film, 0402"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B193",
+      "ref": "R60",
+      "source_value": "RC0402FR-075K1L",
+      "display_value": "RC0402FR-075K1L（5.1kΩ）",
+      "numeric_value": "5.1kΩ",
+      "evidence": "Chip SMD Resistors, 5.1 kΩ, 62.5 mW, 0.01, Thick Film, 0402"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B196",
+      "ref": "R63",
+      "source_value": "0402WGF220JTCE",
+      "display_value": "0402WGF220JTCE（22Ω）",
+      "numeric_value": "22Ω",
+      "evidence": "Chip Resistors 0402 22Ω ±1% 1/16W ±100ppm/℃"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B197",
+      "ref": "R64",
+      "source_value": "0402WGF220JTCE",
+      "display_value": "0402WGF220JTCE（22Ω）",
+      "numeric_value": "22Ω",
+      "evidence": "Chip Resistors 0402 22Ω ±1% 1/16W ±100ppm/℃"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B198",
+      "ref": "R65",
+      "source_value": "0402WGF1001TCE",
+      "display_value": "0402WGF1001TCE（1kΩ）",
+      "numeric_value": "1kΩ",
+      "evidence": "Chip Resistors 0402 1KΩ ±1% 1/16W ±100ppm/℃"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B281",
+      "ref": "Y1",
+      "source_value": "TAXM8M4RDBCCT2T",
+      "display_value": "TAXM8M4RDBCCT2T（8MHz）",
+      "numeric_value": "8MHz",
+      "evidence": "Passive Crystal Oscillators, 8 MHz, SMD3225-4P"
+    },
+    {
+      "sheet": "逐件明细",
+      "address": "B282",
+      "ref": "Y2",
+      "source_value": "XKXGI-SUA-32.768K",
+      "display_value": "XKXGI-SUA-32.768K（32.768kHz）",
+      "numeric_value": "32.768kHz",
+      "evidence": "Passive Crystal Oscillators, 32.768 kHz, SMD3215_2P"
+    }
+  ],
+  "updated_sha256": "1caaa65bd9ff517f03f8c1d6ab1a4b1116017606f695c5d21b6e3ac96029d639",
+  "verification": {
+    "display_cells_updated": 45,
+    "summary_display_cells": 15,
+    "detail_display_cells": 30,
+    "all_other_cell_values_and_formulas_unchanged": true,
+    "cell_styles_unchanged": true,
+    "MPNs_and_quantities_unchanged": true,
+    "CSV_files_unchanged": true,
+    "print_pages": 2,
+    "print_visual_review_passed": true
+  }
+}
