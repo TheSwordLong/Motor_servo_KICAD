@@ -101,4 +101,8 @@
 	(lib (name "GZ1608D601TF") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/GZ1608D601TF.kicad_sym") (options "") (descr ""))
 	(lib (name "PRTR5V0U2X") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/PRTR5V0U2X.kicad_sym") (options "") (descr ""))
 	(lib (name "LMV7275MFX_NOPB") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/LMV7275MFX_NOPB.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74LVC2G06DBVR") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/SN74LVC2G06DBVR.kicad_sym") (options "") (descr ""))
+	(lib (name "KF2EDGK-5.08-2P") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/KF2EDGK-5.08-2P.kicad_sym") (options "") (descr ""))
+	(lib (name "Project_Power") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/Project_Power.kicad_sym") (options "") (descr ""))
+	(lib (name "Project_AsDesigned") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/Project_AsDesigned.kicad_sym") (options "") (descr ""))
 )
