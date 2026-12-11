@@ -15,7 +15,7 @@ from reportlab.pdfgen import canvas
 from pypdf import PdfReader
 
 ROOT=Path(__file__).resolve().parents[2]
-BOM=ROOT/'打板文件与BOM/BOM'
+BOM=ROOT.parent/'02_生产与采购/打板文件与BOM/BOM'
 SOURCE=BOM/'GD32F303VET6_4Motor_Control_BOM_20261028.xlsx'
 DEST=BOM/'GD32F303VET6_4Motor_Control_BOM_A4打印版_20261029.pdf'
 QA=ROOT/'tmp/pdfs/bom_a4_20261029'

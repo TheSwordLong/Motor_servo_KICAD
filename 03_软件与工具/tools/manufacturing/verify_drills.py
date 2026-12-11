@@ -4,7 +4,7 @@ from pathlib import Path
 import pcbnew
 ROOT=Path(__file__).resolve().parents[2]
 WORK=ROOT/'tmp/manufacturing_0p5oz_20261028'
-b=pcbnew.LoadBoard(str(ROOT/'GD32F303VET6_4Motor_Control.kicad_pcb'))
+b=pcbnew.LoadBoard(str(ROOT.parent/'01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pcb'))
 expected={'PTH':[],'NPTH':[]}
 mm=pcbnew.ToMM
 for v in b.GetTracks():

@@ -6,7 +6,7 @@ from pathlib import Path
 import openpyxl
 ROOT=Path(__file__).resolve().parents[2]
 WORK=ROOT/'tmp/manufacturing_0p5oz_20261028'
-OLD=ROOT/'production/backup_before_0p5oz_20261028/打板文件与BOM'
+OLD=ROOT.parent/'02_生产与采购/production/backup_before_0p5oz_20261028/打板文件与BOM'
 OUT=WORK/'delivery'
 NAME='GD32F303VET6_4Motor_Control'
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
@@ -15,7 +15,7 @@ def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def clean(s):return '\n'.join(l for l in s.splitlines() if not l.startswith('G04') and not l.startswith(';'))
 
 def check_bom(after):
-    workbook=next((ROOT/'打板文件与BOM/BOM').glob('*.xlsx'))
+    workbook=next((ROOT.parent/'02_生产与采购/打板文件与BOM/BOM').glob('*.xlsx'))
     w=openpyxl.load_workbook(workbook,data_only=True)
     components={c.get('ref'):c for c in ET.parse(WORK/'netlist.xml').getroot().find('components')}
     fps={f['ref']:f for f in after['footprints']}
@@ -44,7 +44,7 @@ def check_bom(after):
         groups.append(r)
     assert len(group_refs)==len(set(group_refs)) and set(group_refs)==purchased
     assert sum(r[2] for r in groups)==w['采购汇总']['D3'].value==151
-    for p in (ROOT/'打板文件与BOM/BOM').iterdir():assert sha(p)==sha(OLD/'BOM'/p.name)
+    for p in (ROOT.parent/'02_生产与采购/打板文件与BOM/BOM').iterdir():assert sha(p)==sha(OLD/'BOM'/p.name)
     return {'workbook_preserved_byte_for_byte':True,'csvs_preserved_byte_for_byte':True,'detail_rows_checked_against_fresh_netlist':len(detail),
             'summary_groups_checked_against_detail':len(groups),'purchase_pieces':len(purchased),'pcb_footprints':len(fps),
             'missing_MPN_groups':sum(not r[3] for r in groups),'missing_LCSC_groups':sum(not r[7] for r in groups),'missing_Huaqiu_groups':sum(not r[8] for r in groups)}
@@ -57,7 +57,7 @@ def main():
     for a,b in zip(before['vias'],after['vias']):
         assert all(a[k]==b[k] for k in ['position','net','drill','diameter'])
         assert b['filling']==1 and b['capping']==1
-    assert sha(ROOT/(NAME+'.kicad_pcb'))==after['source_sha256']
+    assert sha(ROOT.parent/'01_硬件设计'/(NAME+'.kicad_pcb'))==after['source_sha256']
     drcb=read(WORK/'drc_before.json');drc=read(WORK/'drc_after.json');erc=read(WORK/'erc.json')
     assert drcb['violations']==drc['violations']
     assert not drc['unconnected_items'] and not drc['schematic_parity']
@@ -96,7 +96,7 @@ def main():
     assert power['snapshot_sha256']==after['source_sha256'] and power['pass_voltage_estimate']
     assert max(v for c in power['convergence'] for v in c['relative_diagonal_difference'])<.05
     OUT.mkdir(exist_ok=True);checks=OUT/'checks';checks.mkdir(exist_ok=True)
-    shutil.copytree(ROOT/'打板文件与BOM/BOM',OUT/'BOM',dirs_exist_ok=True)
+    shutil.copytree(ROOT.parent/'02_生产与采购/打板文件与BOM/BOM',OUT/'BOM',dirs_exist_ok=True)
     archive_names=[]
     for folder,prefix in [('嘉立创','JLCPCB'),('华秋','HUAQIU')]:
         (OUT/folder).mkdir(exist_ok=True)
@@ -118,10 +118,10 @@ def main():
         for source,violations in [('DRC',drc['violations']),('ERC',ercs)]:
             for v in violations:writer.writerow([source,v['severity'],v['type'],v['description'],'; '.join(i.get('description','') for i in v.get('items',[]))])
     sources=read(OLD/'checks/source_sha256.json')
-    sourcehash={str(p):sha(ROOT/p) for p in sources}
+    sourcehash={str(p):sha(ROOT.parent/'01_硬件设计'/p) for p in sources}
     changed=[p for p in sources if sources[p]!=sourcehash[p]]
     assert changed==[NAME+'.kicad_pcb'],changed
-    sourcehash['README.md']=sha(ROOT/'README.md')
+    sourcehash['README.md']=sha(ROOT.parent/'README.md')
     save(checks/'source_sha256.json',sourcehash)
     save(checks/'bom_verification.json',bom)
     fabrication={**drills,'gerbers':gerbers,'same_origin_all_layers':True,'absolute_origin_mm':True,'outline_closed':True,

@@ -4,8 +4,8 @@ from pathlib import Path
 from board_snapshot import children,stable_blocks
 
 ROOT=Path(__file__).resolve().parents[2]
-pcb=ROOT/'GD32F303VET6_4Motor_Control.kicad_pcb'
-backup=ROOT/'production/backup_before_0p5oz_20261028'/pcb.name
+pcb=ROOT.parent/'01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pcb'
+backup=ROOT.parent/'02_生产与采购/production/backup_before_0p5oz_20261028'/pcb.name
 old=pcb.read_text(encoding='utf-8')
 assert hashlib.sha256(pcb.read_bytes()).digest()==hashlib.sha256(backup.read_bytes()).digest(),'PCB changed since backup'
 general=next(c for c in children(old) if c.startswith('(general'))

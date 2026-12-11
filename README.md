@@ -1,6 +1,6 @@
 # GD32F303 四路电机控制板 · V2.0
 
-[V2.0 硬件版本更新说明](RELEASE_NOTES_V2.0.md)
+[V2.0 硬件版本更新说明](04_文档/RELEASE_NOTES_V2.0.md)
 
 本分支保存 GD32F303VET6 四路 24 V 电机控制板的 KiCad 设计，以及配套控制软件的源码快照。硬件与软件均以本次提交中的文件为准。
 
@@ -8,25 +8,27 @@
 
 ## 目录与入口
 
-- [采购报价与比价](采购资料/报价与比价/) 包含三份样品报价表和单板物料市场估算。
-- [打板文件与 BOM](打板文件与BOM/) 包含嘉立创、华秋打板包及正式装配资料。
-- [历史工程资料](历史工程资料/) 保存旧版 BOM、贴片坐标、打印版和运行记录。
+[打开当前 KiCad 主工程](01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pro)
+
+- [采购报价与比价](02_生产与采购/采购资料/报价与比价/) 包含三份样品报价表和单板物料市场估算。
+- [打板文件与 BOM](02_生产与采购/打板文件与BOM/) 包含嘉立创、华秋打板包及正式装配资料。
+- [历史工程资料](05_历史归档/历史工程资料/) 保存旧版 BOM、贴片坐标、打印版和运行记录。
 
 | 文件或目录 | 用途 |
 | --- | --- |
-| `GD32F303VET6_4Motor_Control.kicad_pro` | KiCad 主工程入口 |
-| `GD32F303VET6_4Motor_Control.kicad_sch` | 顶层原理图 |
-| `GD32F303VET6_4Motor_Control.kicad_pcb` | 六层 PCB |
-| `POWER.kicad_sch` | 电源及保护电路 |
-| `GD32F303VET6.kicad_sch` | MCU、时钟、复位及存储接口 |
-| `Motor_Comm.kicad_sch` | 四路电机 PWM、DIR、BRAKE、FG 接口 |
-| `RS485.kicad_sch`、`TTL_CH340.kicad_sch` | RS485 与 USB 转串口 |
-| `CAN.kicad_sch`、`RS232.kicad_sch` | CAN、RS232 电路，需按当前装配标记确认是否启用 |
-| `kicad_api_libs/` | 项目符号、封装与部分 3D 模型 |
+| `01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pro` | KiCad 主工程入口 |
+| `01_硬件设计/GD32F303VET6_4Motor_Control.kicad_sch` | 顶层原理图 |
+| `01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pcb` | 六层 PCB |
+| `01_硬件设计/POWER.kicad_sch` | 电源及保护电路 |
+| `01_硬件设计/GD32F303VET6.kicad_sch` | MCU、时钟、复位及存储接口 |
+| `01_硬件设计/Motor_Comm.kicad_sch` | 四路电机 PWM、DIR、BRAKE、FG 接口 |
+| `01_硬件设计/RS485.kicad_sch`、`01_硬件设计/TTL_CH340.kicad_sch` | RS485 与 USB 转串口 |
+| `01_硬件设计/CAN.kicad_sch`、`01_硬件设计/RS232.kicad_sch` | CAN、RS232 电路，需按当前装配标记确认是否启用 |
+| `01_硬件设计/kicad_api_libs/` | 项目符号、封装与部分 3D 模型 |
 | `sym-lib-table`、`fp-lib-table` | 项目级库路径配置 |
-| `firmware/` | MCU 固件、主机工具、ROS2 源码与说明 |
+| `03_软件与工具/firmware/` | MCU 固件、主机工具、ROS2 源码与说明 |
 
-根目录的独立 `*_Module.kicad_sch` 文件包含参考模块；主工程实际使用哪些子页，以顶层原理图的层次结构为准。
+硬件设计目录的独立 `01_硬件设计/*_Module.kicad_sch` 文件包含参考模块；主工程实际使用哪些子页，以顶层原理图的层次结构为准。
 
 ## 硬件概况
 
@@ -40,7 +42,7 @@
 
 ### 打开 KiCad
 
-使用 **KiCad 10.0 或能兼容当前文件格式的版本**打开根目录 `.kicad_pro`。保留项目目录结构，使库表中的 `${KIPRJMOD}` 相对路径可用。
+使用 **KiCad 10.0 或能兼容当前文件格式的版本**打开 01_硬件设计 目录中的 `.kicad_pro`。保留项目目录结构，使库表中的 `${KIPRJMOD}` 相对路径可用。
 
 若文件在 KiCad 窗口外更新，请先处理窗口中的未保存修改，再重新载入；不要用旧窗口覆盖磁盘上的新版本。
 
@@ -53,7 +55,7 @@
 - 按60℃铜温、15.2 μm内铜、实际铜形和保守单层地回流估算，并对平面电阻增加20%余量：CN5、CN6、CN7、CN8单路5 A时，供电加回流总压降约 **0.058 / 0.047 / 0.049 / 0.037 V**。已计入四个插件孔孔壁，孔铜20 μm是待工厂确认的计算假设；不包括接插件接触电阻及外部线缆。估算满足0.12 V目标，故未改动铜路或增加过孔。全板总电流上限仍为5 A，不能四路同时各5 A。
 - 实物温升尚未测试；上述为直流电阻计算，不是热仿真。样板需在约40℃环境、输入总电流不超过5 A的单路及多路负载下测试，目标铜路温升≤20℃。
 - 已重新填铜：DRC 0错误、13条原有丝印警告，未连接0、板图一致性问题0；ERC 0错误、524条原有警告。网络、布局、走线、孔位及制造图形保持不变。BOM已与新网表复核，保留70类、151件采购物料及276行明细。
-- 当前交付统一在 [`打板文件与BOM/`](打板文件与BOM/)：两家ZIP各仅含11份Gerber及2份钻孔文件；工艺说明、钻孔图、预览、计算和检查报告全部在ZIP外。具体见 [`制造说明与检查结果.txt`](打板文件与BOM/制造说明与检查结果.txt) 和 [`0.5oz载流与验证报告.txt`](打板文件与BOM/checks/0.5oz载流与验证报告.txt)。修改前备份：`production/backup_before_0p5oz_20261028/`。本次未操作网站订单或付款。
+- 当前交付统一在 [`02_生产与采购/打板文件与BOM/`](02_生产与采购/打板文件与BOM/)：两家ZIP各仅含11份Gerber及2份钻孔文件；工艺说明、钻孔图、预览、计算和检查报告全部在ZIP外。具体见 [`制造说明与检查结果.txt`](02_生产与采购/打板文件与BOM/制造说明与检查结果.txt) 和 [`0.5oz载流与验证报告.txt`](02_生产与采购/打板文件与BOM/checks/0.5oz载流与验证报告.txt)。修改前备份：`02_生产与采购/production/backup_before_0p5oz_20261028/`。本次未操作网站订单或付款。
 
 ## 通道命名与 FG4 更新（2026-10-26）
 
@@ -84,7 +86,7 @@
 
 - 项目符号库与原理图缓存同步更新：PC6～PC9 与备用未连接的 PD12～PD15 均位于新符号的 U7C 单元；MCU-01 / U7A 与 MCU-02 / U7B 保留。
 - PCB 已同步上述焊盘网络，保留原有布局和走线；四路 PWM 尚未布线。
-- **固件尚未适配此映射。** 当前 `firmware/` 仍使用 TIMER3 / PD12～PD15，不能直接作为本版四路 PWM 控制固件使用。后续需修改为 TIMER7 / GPIOC PC6～PC9，取消旧 TIMER3 重映射配置，核对 APB2 定时器时钟及 PWM 周期，并配置高级定时器主输出使能和安全空闲电平。保持现有低有效 PWM 及高电平停止语义。
+- **固件尚未适配此映射。** 当前 `03_软件与工具/firmware/` 仍使用 TIMER3 / PD12～PD15，不能直接作为本版四路 PWM 控制固件使用。后续需修改为 TIMER7 / GPIOC PC6～PC9，取消旧 TIMER3 重映射配置，核对 APB2 定时器时钟及 PWM 周期，并配置高级定时器主输出使能和安全空闲电平。保持现有低有效 PWM 及高电平停止语义。
 - 本次仅修改硬件文件与说明，未修改、编译或烧录固件。
 
 ## Wi-Fi / OTA 停用（2026-10-25）
@@ -104,15 +106,15 @@
 - OTA/IAP 目前完成硬件和方案，尚未实现升级固件；现有应用链接地址及串口配置仍需调整。
 - 原理图精简时 ERC 为 0 错误、554 条原有警告，无新增项；PCB 保存为当前工作版本，尚未完成与 Wi-Fi 原理图的同步及布线验收。
 
-[原理图预览](docs/wifi_ota/WiFi_OTA.svg) · [OTA / IAP 设计说明](docs/wifi_ota/WiFi_OTA_IAP_design.html) · [原理图检查记录](docs/wifi_ota/verification.json)
+[原理图预览](04_文档/docs/wifi_ota/WiFi_OTA.svg) · [OTA / IAP 设计说明](04_文档/docs/wifi_ota/WiFi_OTA_IAP_design.html) · [原理图检查记录](04_文档/docs/wifi_ota/verification.json)
 
 ## 固件与软件
 
-源码入口：[firmware/README.md](firmware/README.md)；详细说明：[firmware/docs/README.md](firmware/docs/README.md)。
+源码入口：[03_软件与工具/firmware/README.md](03_软件与工具/firmware/README.md)；详细说明：[03_软件与工具/firmware/docs/README.md](03_软件与工具/firmware/docs/README.md)。
 
-`firmware/` 是 `GD32F303VET6_MotorControl` 工作目录于 **2026-10-22** 收录的源码快照，包含当时尚未提交的 BSP 修改。来源仓库的基准提交为 `25c6ce84a96e671c2c6e35e70acc02d851ee985c`；该提交号不能单独代表本快照全部内容。
+`03_软件与工具/firmware/` 是 `GD32F303VET6_MotorControl` 工作目录于 **2026-10-22** 收录的源码快照，包含当时尚未提交的 BSP 修改。来源仓库的基准提交为 `25c6ce84a96e671c2c6e35e70acc02d851ee985c`；该提交号不能单独代表本快照全部内容。
 
-本仓库不嵌套原固件仓库的 `.git`，不包含构建缓存、旧二进制、调试设备包压缩档、临时备份及历史验证截图/日志。原固件说明中指向 `docs/verification/` 的历史证据链接可能不可用；它们也不代表本次上传重新完成了验证。
+本仓库不嵌套原固件仓库的 `.git`，不包含构建缓存、旧二进制、调试设备包压缩档、临时备份及历史验证截图/日志。原固件说明中指向 `04_文档/docs/verification/` 的历史证据链接可能不可用；它们也不代表本次上传重新完成了验证。
 
 主要内容：
 
@@ -124,7 +126,7 @@
 
 ### 编译
 
-需要 ARM GNU Toolchain、CMake（项目要求至少 3.22；使用当前 version 6 preset 需 CMake 3.25 或更高）及 Ninja。在 `firmware/` 目录运行：
+需要 ARM GNU Toolchain、CMake（项目要求至少 3.22；使用当前 version 6 preset 需 CMake 3.25 或更高）及 Ninja。在 `03_软件与工具/firmware/` 目录运行：
 
 ```sh
 cmake --preset debug
@@ -133,7 +135,7 @@ cmake --build --preset debug
 
 当前快照保留来源工程配置：`CMakePresets.json` 的 Ninja 路径、`cmake/arm-none-eabi.cmake` 的 ARM 工具链路径包含本机绝对路径。换电脑需先改为本机安装路径，不能假定克隆后无需配置即可编译。
 
-编译结果位于 `firmware/build/debug/`，包含 ELF、HEX、BIN 和 MAP。更多步骤见[编译与下载手册](firmware/docs/编译与下载操作手册.md)。本次上传不会烧录 MCU，也不会运行电机。
+编译结果位于 `03_软件与工具/firmware/build/debug/`，包含 ELF、HEX、BIN 和 MAP。更多步骤见[编译与下载手册](03_软件与工具/firmware/docs/编译与下载操作手册.md)。本次上传不会烧录 MCU，也不会运行电机。
 
 ### 离线测试
 
@@ -146,7 +148,7 @@ python -m unittest discover -s tests -p test_robot_host.py -v
 
 ### 本次归档验证（2026-10-22）
 
-- 在 `firmware/` 快照目录完成 CMake/Ninja 配置与编译，生成 ELF、HEX、BIN、MAP。
+- 在 `03_软件与工具/firmware/` 快照目录完成 CMake/Ninja 配置与编译，生成 ELF、HEX、BIN、MAP。
 - `test_robot_host.py` 的 10 项离线单元测试全部通过。
 - 编译存在 `syscalls.c` 未使用参数警告和链接器 RWX LOAD 段警告；不是零警告构建。
 - 未烧录、未运行电机，未执行本版软硬件联合验收或完整 ERC/DRC 验收。
@@ -154,7 +156,7 @@ python -m unittest discover -s tests -p test_robot_host.py -v
 ## 软硬件适配注意事项
 
 1. **默认通信入口不能混淆。** 当前机器人代码默认通过 USART0 / CH340 使用 Modbus；保留的 RS485 驱动使用 USART1，不能仅凭源码中存在 `rs485.c` 就认为主程序已启用 RS485。
-2. **RS485 方向控制尚需适配核对。** `firmware/BSP/board_config.h` 与 `rs485.c` 保留 PA1 控制 DE 的旧隔离版本逻辑；新版硬件已采用 TX 自动方向电路。启用前应核对 PA2/PA3、PA1 的实际用途、回波处理和波形，不能直接套用旧注释。
+2. **RS485 方向控制尚需适配核对。** `03_软件与工具/firmware/BSP/board_config.h` 与 `rs485.c` 保留 PA1 控制 DE 的旧隔离版本逻辑；新版硬件已采用 TX 自动方向电路。启用前应核对 PA2/PA3、PA1 的实际用途、回波处理和波形，不能直接套用旧注释。
 3. **电机控制极性须逐路验证。** 原理图的 MOS/电平转换可能改变 DIR、BRAKE、PWM 的电平含义；以 MCU 引脚、电机端实测和最新网表共同确认。首次测试应限流、空载或解除机械负载。
 4. **不作装配不等于从 PCB 删除。** DNP 器件可能仍有封装；应确认板外备用器件、BOM、贴片坐标和实际装配一致。
 5. **历史文档可能过时。** 根目录 `使用文档.md` 含旧四层板等描述。当前六层板参数以本 README 和当前 PCB 文件为准，不按旧说明直接生产。
