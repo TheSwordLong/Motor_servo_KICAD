@@ -5,17 +5,14 @@
 	(uuid "91f00bf6-378b-4d3f-a3d1-cdfb13480735")
 	(paper "A4")
 	(lib_symbols
-		(symbol "0603B104K500CT:0603B104K500CT"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Project_AsDesigned:TC0525F1000T5E"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 5.08 6.858 0)
+			(property "Reference" "R"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -24,8 +21,8 @@
 					)
 				)
 			)
-			(property "Value" "0603B104K500CT"
-				(at 5.08 -3.302 0)
+			(property "Value" "TC0525F1000T5E"
+				(at 0 7.366 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -34,7 +31,7 @@
 					)
 				)
 			)
-			(property "Footprint" "kicad_api_lib:0603B104K500CT"
+			(property "Footprint" "kicad_api_lib:TC0525F1000T5E"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -45,7 +42,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://file.elecfans.com/web1/M00/85/45/o4YBAFxuX5eAOrDGABKuxiKjpIQ835.pdf?filename=ASC_+General+Purpose_001AB_AS.pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -56,7 +53,7 @@
 					)
 				)
 			)
-			(property "Description" "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
+			(property "Description" "阻值:100Ω;精度:±1%;功率:250mW;"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +64,7 @@
 					)
 				)
 			)
-			(property "MPN" "0603B104K500CT"
+			(property "MPN" "TC0525F1000T5E"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -78,7 +75,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Walsin Technologies"
+			(property "Manufacturer" "Royal Electronic Factory"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -89,7 +86,7 @@
 					)
 				)
 			)
-			(property "body_length" "1.6 mm"
+			(property "huaqiu_pn" "G6464272"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,7 +97,7 @@
 					)
 				)
 			)
-			(property "capacitance" "100 nF"
+			(property "operating_temperature" "-55 °C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -111,7 +108,7 @@
 					)
 				)
 			)
-			(property "case_code_imperial" "0603"
+			(property "overload_voltage" "150 V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -122,7 +119,7 @@
 					)
 				)
 			)
-			(property "depth" "800 µm"
+			(property "package" "0805"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -133,7 +130,7 @@
 					)
 				)
 			)
-			(property "dielectric_material" "陶瓷"
+			(property "power_rating" "250 mW"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -144,7 +141,7 @@
 					)
 				)
 			)
-			(property "grade" "消费级"
+			(property "temperature_coefficient" "25 ppm/°C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -155,7 +152,7 @@
 					)
 				)
 			)
-			(property "huaqiu_pn" "G3968056"
+			(property "tolerance" "1 %"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -166,586 +163,10 @@
 					)
 				)
 			)
-			(property "lead_free" "Lead Free"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "mount" "表面贴装"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "operating_temperature" "-55 °C, 125 °C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "package" "0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging" "Tape and Reel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "radiation_hardening" "No"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "reach_svhc_compliant" "Unknown"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "temperature_characteristic" "X7R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "terminal_pitch" "1.20 mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "tolerance" "10 %"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "voltage_rating" "50 V"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "0603B104K500CT_0_1"
+			(symbol "TC0525F1000T5E_0_1"
 				(polyline
 					(pts
-						(xy -2.032 2.032) (xy 2.032 2.032)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 0.508) (xy 2.032 0.508)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "0603B104K500CT_1_1"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "BLM18AG601SN1D:FerriteBead"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FB"
-				(at 8.89 4.064 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BLM18AG601SN1D"
-				(at 9.144 -6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "kicad_api_lib:BLM18AG601SN1D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://file.elecfans.com/web1/M00/98/3C/pIYBAF0SvoaAcrU3AAOSeBZUswg503.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "FERRITE CHIP 600 OHM 500MA 0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "body_length" "1.6 mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "body_width" "800 µm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "case_code_imperial" "0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "certification" "RoHS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "core_material" "Ferrite"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "current_rating" "500 mA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "dc_resistance" "380 mΩ"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "depth" "800 µm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "frequency" "100 MHz"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "height" "800 µm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "huaqiu_pn" "G0028416"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "impedance" "600 Ω"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "BLM18AG601SN1D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "military_standard" "Not"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "mount" "表面贴装"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "number_of_circuits" "1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "number_of_lines" "1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "operating_temperature" "-55 °C, 125 °C"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "package" "0603"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "packaging" "Tape and Reel"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "pins" "2"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "radiation_hardening" "No"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "reach_svhc_compliant" "No SVHC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "resistance" "500 mΩ"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "shielding" "Unshielded"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "termination" "SMD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "test_frequency" "100 MHz"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "tolerance" "25 %"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Murata"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "lead_free" "Lead Free"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FerriteBead_0_1"
-				(polyline
-					(pts
-						(xy -2.7686 -0.8636) (xy -1.7018 0.9906) (xy 2.7686 -1.5748) (xy 1.6764 -3.429) (xy -2.7686 -0.8636)
+						(xy 0 1.016) (xy 0 1.27)
 					)
 					(stroke
 						(width 0)
@@ -757,7 +178,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 0.0254)
+						(xy 0 1.016) (xy 1.016 0.635) (xy 0 0.254) (xy -1.016 -0.127) (xy 0 -0.508)
 					)
 					(stroke
 						(width 0)
@@ -769,7 +190,31 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.54) (xy 0 -2.4892)
+						(xy 0 -0.508) (xy 1.016 -0.889) (xy 0 -1.27) (xy -1.016 -1.651) (xy 0 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 1.016 -2.413) (xy 0 -2.794) (xy -1.016 -3.175) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.556) (xy 0 -3.81)
 					)
 					(stroke
 						(width 0)
@@ -780,10 +225,10 @@
 					)
 				)
 			)
-			(symbol "FerriteBead_1_1"
+			(symbol "TC0525F1000T5E_1_1"
 				(pin passive line
 					(at 0 2.54 270)
-					(length 2.54)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -801,7 +246,7 @@
 				)
 				(pin passive line
 					(at 0 -5.08 90)
-					(length 2.54)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -820,7 +265,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SP3232EEN-L_TR:SP3232EEN-L_TR"
+		(symbol "Project_AsDesigned:SP3232EEN-L_TR"
 			(pin_names
 				(offset 1.0142)
 			)
@@ -1482,14 +927,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TC0525F1000T5E:TC0525F1000T5E"
+		(symbol "Project_AsDesigned:0603B104K500CT"
+			(pin_numbers
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 0 -10.16 0)
+			(property "Reference" "C"
+				(at 5.08 6.858 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1498,8 +946,8 @@
 					)
 				)
 			)
-			(property "Value" "TC0525F1000T5E"
-				(at 0 7.366 0)
+			(property "Value" "0603B104K500CT"
+				(at 5.08 -3.302 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1508,7 +956,7 @@
 					)
 				)
 			)
-			(property "Footprint" "kicad_api_lib:TC0525F1000T5E"
+			(property "Footprint" "kicad_api_lib:0603B104K500CT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1519,7 +967,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "http://file.elecfans.com/web1/M00/85/45/o4YBAFxuX5eAOrDGABKuxiKjpIQ835.pdf?filename=ASC_+General+Purpose_001AB_AS.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1530,7 +978,7 @@
 					)
 				)
 			)
-			(property "Description" "阻值:100Ω;精度:±1%;功率:250mW;"
+			(property "Description" "Chip Capacitor, 100 nF, 50 V, 0603, 10 %"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1541,7 +989,7 @@
 					)
 				)
 			)
-			(property "MPN" "TC0525F1000T5E"
+			(property "MPN" "0603B104K500CT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1552,7 +1000,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Royal Electronic Factory"
+			(property "Manufacturer" "Walsin Technologies"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1563,7 +1011,7 @@
 					)
 				)
 			)
-			(property "huaqiu_pn" "G6464272"
+			(property "body_length" "1.6 mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1574,7 +1022,7 @@
 					)
 				)
 			)
-			(property "operating_temperature" "-55 °C"
+			(property "capacitance" "100 nF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1585,7 +1033,7 @@
 					)
 				)
 			)
-			(property "overload_voltage" "150 V"
+			(property "case_code_imperial" "0603"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1596,7 +1044,7 @@
 					)
 				)
 			)
-			(property "package" "0805"
+			(property "depth" "800 µm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1607,7 +1055,7 @@
 					)
 				)
 			)
-			(property "power_rating" "250 mW"
+			(property "dielectric_material" "陶瓷"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1618,7 +1066,7 @@
 					)
 				)
 			)
-			(property "temperature_coefficient" "25 ppm/°C"
+			(property "grade" "消费级"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1629,7 +1077,7 @@
 					)
 				)
 			)
-			(property "tolerance" "1 %"
+			(property "huaqiu_pn" "G3968056"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1640,13 +1088,134 @@
 					)
 				)
 			)
-			(symbol "TC0525F1000T5E_0_1"
+			(property "lead_free" "Lead Free"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "mount" "表面贴装"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "operating_temperature" "-55 °C, 125 °C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "package" "0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "packaging" "Tape and Reel"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "radiation_hardening" "No"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "reach_svhc_compliant" "Unknown"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "temperature_characteristic" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "terminal_pitch" "1.20 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "tolerance" "10 %"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "voltage_rating" "50 V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0603B104K500CT_0_1"
 				(polyline
 					(pts
-						(xy 0 1.016) (xy 0 1.27)
+						(xy -2.032 2.032) (xy 2.032 2.032)
 					)
 					(stroke
-						(width 0)
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -1655,46 +1224,10 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.016) (xy 1.016 0.635) (xy 0 0.254) (xy -1.016 -0.127) (xy 0 -0.508)
+						(xy -2.032 0.508) (xy 2.032 0.508)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.508) (xy 1.016 -0.889) (xy 0 -1.27) (xy -1.016 -1.651) (xy 0 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.032) (xy 1.016 -2.413) (xy 0 -2.794) (xy -1.016 -3.175) (xy 0 -3.556)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.556) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0)
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -1702,10 +1235,10 @@
 					)
 				)
 			)
-			(symbol "TC0525F1000T5E_1_1"
+			(symbol "0603B104K500CT_1_1"
 				(pin passive line
-					(at 0 2.54 270)
-					(length 1.27)
+					(at 0 5.08 270)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
@@ -1722,8 +1255,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
+					(at 0 -2.54 90)
+					(length 2.794)
 					(name ""
 						(effects
 							(font
@@ -1742,6 +1275,476 @@
 			)
 			(embedded_fonts no)
 		)
+
+		(symbol "BLM18AG601SN1D:FerriteBead"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at 8.89 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BLM18AG601SN1D"
+				(at 9.144 -6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "kicad_api_lib:BLM18AG601SN1D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://file.elecfans.com/web1/M00/98/3C/pIYBAF0SvoaAcrU3AAOSeBZUswg503.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FERRITE CHIP 600 OHM 500MA 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "body_length" "1.6 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "body_width" "800 µm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "case_code_imperial" "0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "certification" "RoHS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "core_material" "Ferrite"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "current_rating" "500 mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "dc_resistance" "380 mΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "depth" "800 µm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "frequency" "100 MHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "height" "800 µm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "huaqiu_pn" "G0028416"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "impedance" "600 Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BLM18AG601SN1D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "military_standard" "Not"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "mount" "表面贴装"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "number_of_circuits" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "number_of_lines" "1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "operating_temperature" "-55 °C, 125 °C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "package" "0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "packaging" "Tape and Reel"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "pins" "2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "radiation_hardening" "No"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "reach_svhc_compliant" "No SVHC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "resistance" "500 mΩ"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "shielding" "Unshielded"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "termination" "SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "test_frequency" "100 MHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "tolerance" "25 %"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "lead_free" "Lead Free"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "FerriteBead_0_1"
+				(polyline
+					(pts
+						(xy -2.7686 -0.8636) (xy -1.7018 0.9906) (xy 2.7686 -1.5748) (xy 1.6764 -3.429) (xy -2.7686 -0.8636)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0.0254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -2.4892)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "FerriteBead_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+
+
 		(symbol "WJ15EDGRC-3.81-2P:31330102"
 			(pin_names
 				(offset 1.0142)
@@ -2756,7 +2759,7 @@
 		(uuid "c700a011-7c1a-4994-b2fa-6fc8a6098230")
 	)
 	(symbol
-		(lib_id "TC0525F1000T5E:TC0525F1000T5E")
+		(lib_id "Project_AsDesigned:TC0525F1000T5E")
 		(at 162.56 77.47 90)
 		(unit 1)
 		(body_style 1)
@@ -2940,7 +2943,7 @@
 		)
 	)
 	(symbol
-		(lib_id "TC0525F1000T5E:TC0525F1000T5E")
+		(lib_id "Project_AsDesigned:TC0525F1000T5E")
 		(at 110.49 74.93 90)
 		(unit 1)
 		(body_style 1)
@@ -3415,7 +3418,7 @@
 		)
 	)
 	(symbol
-		(lib_id "SP3232EEN-L_TR:SP3232EEN-L_TR")
+		(lib_id "Project_AsDesigned:SP3232EEN-L_TR")
 		(at 137.16 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -3839,7 +3842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0603B104K500CT:0603B104K500CT")
+		(lib_id "Project_AsDesigned:0603B104K500CT")
 		(at 162.56 95.25 90)
 		(unit 1)
 		(body_style 1)
@@ -4144,7 +4147,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0603B104K500CT:0603B104K500CT")
+		(lib_id "Project_AsDesigned:0603B104K500CT")
 		(at 110.49 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -4449,7 +4452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0603B104K500CT:0603B104K500CT")
+		(lib_id "Project_AsDesigned:0603B104K500CT")
 		(at 115.57 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -4833,7 +4836,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0603B104K500CT:0603B104K500CT")
+		(lib_id "Project_AsDesigned:0603B104K500CT")
 		(at 110.49 90.17 90)
 		(unit 1)
 		(body_style 1)
@@ -5548,7 +5551,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0603B104K500CT:0603B104K500CT")
+		(lib_id "Project_AsDesigned:0603B104K500CT")
 		(at 162.56 90.17 90)
 		(unit 1)
 		(body_style 1)
