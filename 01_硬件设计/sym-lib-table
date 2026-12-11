@@ -100,4 +100,5 @@
 	(lib (name "0402WGF1001TCE") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/0402WGF1001TCE.kicad_sym") (options "") (descr ""))
 	(lib (name "GZ1608D601TF") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/GZ1608D601TF.kicad_sym") (options "") (descr ""))
 	(lib (name "PRTR5V0U2X") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/PRTR5V0U2X.kicad_sym") (options "") (descr ""))
+	(lib (name "LMV7275MFX_NOPB") (type "KiCad") (uri "${KIPRJMOD}/kicad_api_libs/LMV7275MFX_NOPB.kicad_sym") (options "") (descr ""))
 )
