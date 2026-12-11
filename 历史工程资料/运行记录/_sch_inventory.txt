@@ -1,0 +1,500 @@
+__FILE__	GD32F303VET6_4Motor_Control.kicad_sch	8186	0	
+sheet	RS485	RS485.kicad_sch		GD32F303VET6_4Motor_Control.kicad_sch
+sheet	CAN	CAN.kicad_sch		GD32F303VET6_4Motor_Control.kicad_sch
+sheet	RS232	RS232.kicad_sch		GD32F303VET6_4Motor_Control.kicad_sch
+sheet	POWER	POWER.kicad_sch		GD32F303VET6_4Motor_Control.kicad_sch
+sheet	MCU_Core	GD32F303VET6.kicad_sch		GD32F303VET6_4Motor_Control.kicad_sch
+__FILE__	RS485.kicad_sch	262053	1	RS485
+sym	#PWR061	GNDS	power:GNDS	
+sym	C44	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	CN4	WJ15EDGRC-3.81-2P	WJ15EDGRC-3.81-2P:31330102	kicad_api_lib:WJ15EDGRC-3.81-2P
+sym	#PWR064	GNDS	power:GNDS	
+sym	C1	100nF	0402X104K160CT:0402X104K160CT	Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+sym	#PWR059	+3V3	power:+3.3V	
+sym	#PWR063	+3V3_ISO	power:VCC	
+sym	R2	120	CRCW0603120RFKEA:CRCW0603120RFKEA	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR060	GND	power:GND	
+sym	R18	10K	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR062	+3V3_ISO	power:VCC	
+sym	R1	10K	AF0603JR-0710KL:AF0603JR-0710KL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	C43	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	U1	SIT3485ESA	SIT3485ESA:SIT3485ESA	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+sym	U9	π131U30	π131U30:PAI_π131X3X	kicad_api_lib:π131U30
+label:label	RS485A			RS485.kicad_sch
+label:label	RS485B			RS485.kicad_sch
+label:label	RS485A			RS485.kicad_sch
+label:label	RS485_RX			RS485.kicad_sch
+label:label	CTRL			RS485.kicad_sch
+label:label	RS485_TX			RS485.kicad_sch
+label:label	CTRL			RS485.kicad_sch
+label:label	RS485B			RS485.kicad_sch
+label:label	RS485_TX			RS485.kicad_sch
+label:label	RS485_RX			RS485.kicad_sch
+label:hierarchical_label	MCU_RS485_TX			RS485.kicad_sch
+label:hierarchical_label	MCU_RS485_DE			RS485.kicad_sch
+label:hierarchical_label	MCU_RS485_RXD			RS485.kicad_sch
+__FILE__	CAN.kicad_sch	92503	1	CAN
+sym	#PWR053	GND	power:GND	
+sym	#PWR052	+3V3	power:+3.3V	
+sym	CN2	WJ15EDGRC-3.81-2P	WJ15EDGRC-3.81-2P:31330102	kicad_api_lib:WJ15EDGRC-3.81-2P
+sym	D1	ESDA6V1L	ESDA6V1L:ESDA6V1L	Package_TO_SOT_SMD:SOT-23-3
+sym	#PWR055	GNDS	power:GND	
+sym	#PWR054	GNDS	power:GNDS	
+sym	C36	100nF	CL05B104KB54PNC:CL05B104KB54PNC	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	C1	100nF	CL05B104KB54PNC:CL05B104KB54PNC	Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+sym	U1	ISO1050DWR	ISO1050DWR:ISO1050DWR	Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm
+sym	R2	120	0603WAF1200T5E:0603WAF1200T5E	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR056	+5V_ISO	power:VCC	
+label:label	CANH			CAN.kicad_sch
+label:label	CANH			CAN.kicad_sch
+label:label	CANL			CAN.kicad_sch
+label:label	CANL			CAN.kicad_sch
+label:hierarchical_label	CAN_RXD			CAN.kicad_sch
+label:hierarchical_label	CAN_TXD			CAN.kicad_sch
+__FILE__	RS232.kicad_sch	107550	1	RS232
+sym	R2	100	TC0525F1000T5E:TC0525F1000T5E	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder  [DNP]
+sym	R1	22	TC0525F1000T5E:TC0525F1000T5E	Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder  [DNP]
+sym	CN3	WJ15EDGRC-3.81-2P	WJ15EDGRC-3.81-2P:31330102	kicad_api_lib:WJ15EDGRC-3.81-2P  [DNP]
+sym	U1	SP3232EEN-L/TR	SP3232EEN-L_TR:SP3232EEN-L_TR	Package_SO:SOIC-16_3.9x9.9mm_P1.27mm  [DNP]
+sym	C3	100nF	0603B104K500CT:0603B104K500CT	Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder  [DNP]
+sym	C4	100nF	0603B104K500CT:0603B104K500CT	Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder  [DNP]
+sym	C5	100nF	0603B104K500CT:0603B104K500CT	Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder  [DNP]
+sym	#PWR057	+3V3	power:+3.3V	
+sym	C1	100nF	0603B104K500CT:0603B104K500CT	Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder  [DNP]
+sym	FB1	BLM18AG601SN1D	BLM18AG601SN1D:FerriteBead	kicad_api_lib:BLM18AG601SN1D  [DNP]
+sym	C2	100nF	0603B104K500CT:0603B104K500CT	Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder  [DNP]
+sym	#PWR058	GND	power:GND	
+label:label	RS232_TX1			RS232.kicad_sch
+label:label	RS232_RX1			RS232.kicad_sch
+label:label	RS232_TX1			RS232.kicad_sch
+label:label	RS232_RX1			RS232.kicad_sch
+label:hierarchical_label	MCU_RS232_RX1			RS232.kicad_sch
+label:hierarchical_label	MCU_RS232_TX1			RS232.kicad_sch
+__FILE__	POWER.kicad_sch	2426006	1	POWER
+sym	C13	100nF	0402B104K500CT:0402B104K500CT	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	D1	SS34	SS34:SS34	Diode_SMD:D_SMA
+sym	L2	SMMS0650-680M	SMMS0650-680M:L_Iron	kicad_api_lib:SMMS0650-680M
+sym	U1	XL1509-5.0	XL1509-5.0:XL1509-5.0	Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+sym	#PWR030	+3V3	power:+1V2	
+sym	U3	SY8089A1AAC	SY8089A1AAC:SYH407AAC	kicad_api_lib:SY8089A1AAC
+sym	#FLG07	PWR_FLAG	power:PWR_FLAG	
+sym	C3	4.7uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	R9	22K	CRCW040222K0FKED:CRCW040222K0FKED	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	D2	LED	Device:LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+sym	C15	100nF	0402B104K500CT:0402B104K500CT	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#FLG06	PWR_FLAG	power:PWR_FLAG	
+sym	#PWR024	Earth	power:Earth	
+sym	#PWR025	VBUS	power:+1V8	  [DNP]
+sym	R1	10k	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	D5	MMBD1504A	MMBD1504A:MMBD1504A	Package_TO_SOT_SMD:TSOT-23_HandSoldering  [DNP]
+sym	C1	220µF	RVT1E221M0607:RVT1E221M0607	Capacitor_SMD:CP_Elec_6.3x7.7
+sym	Q2	MMDT5401	MMDT5401:MMDT5401	Package_TO_SOT_SMD:SOT-363_SC-70-6  [DNP]
+sym	R10	1.8M	RK73H1JTTD1804F:RK73H1JTTD1804F	Resistor_SMD:R_0603_1608Metric  [DNP]
+sym	D1	SMBJ24A	SMBJ24A:D_Schottky_Filled	kicad_api_lib:SMBJ24A
+sym	#FLG02	PWR_FLAG	power:PWR_FLAG	
+sym	U5	SY8089AAC	SY8089AAC:SY8089AAC	Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+sym	#PWR017	GNDS	power:GNDS	
+sym	#FLG05	PWR_FLAG	power:PWR_FLAG	
+sym	#PWR011	GND	power:GND	
+sym	R6	1M	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	C6	10uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	L3	2.2uH	SWPA3015S2R2NT:SWPA3015S2R2NT	Inductor_SMD_Wurth:L_Wurth_WE-LQSH-3012
+sym	D6	BZT52C12	BZT52C12:BZT52C12	Diode_SMD:D_SOD-123  [DNP]
+sym	CN1	KF128L-5.08-2P	KF128L-5.08-2P:15ETYRC-3.5-02P-14-00AH	kicad_api_lib:KF128L-5.08-2P
+sym	C7	10uF	Device:C	Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+sym	R8	100K	WR04X1003FTL:WR04X1003FTL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	U4	CH213K	CH213K:WCH_CH213K	kicad_api_lib:CH213K
+sym	#PWR05	GND	power:GNDS	
+sym	C11	1nF	Device:C_Small	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	C9	10uF	CL10A106MP8NNNC:CL10A106MP8NNNC	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	C8	1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#PWR013	GNDS	power:GNDS	
+sym	#PWR028	GND	power:GND	  [DNP]
+sym	#PWR06	+24V	power:+24V	
+sym	#PWR01	+24V	power:+24V	
+sym	#PWR018	+5V_ISO	power:+5V	
+sym	C2	10uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#PWR010	+3V3_ISO	power:+5V	
+sym	#PWR023	GND	power:GND	
+sym	R4	100k	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	H4	MountingHole_Pad	Mechanical:MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad
+sym	R5	10K	RC0402JR-0710KL:RC0402JR-0710KL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR08	+5V	power:+5V	
+sym	#PWR020	GNDS	power:GNDS	
+sym	D3	LED	Device:LED	LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+sym	#PWR031	Earth	power:Earth	
+sym	R3	22.1k	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR03	GND	power:GNDS	
+sym	#FLG01	PWR_FLAG	power:PWR_FLAG	
+sym	#PWR015	GNDS	power:GNDS	
+sym	#PWR07	GND	power:GND	
+sym	#PWR027	GND	power:GND	  [DNP]
+sym	C2	470µF	RVT1E471M0810:RVT1E471M0810	Capacitor_SMD:CP_Elec_8x10
+sym	H2	MountingHole_Pad	Mechanical:MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad
+sym	#FLG04	PWR_FLAG	power:PWR_FLAG	
+sym	#FLG03	PWR_FLAG	power:PWR_FLAG	
+sym	#PWR019	+5V_ISO	power:+5V	
+sym	#PWR026	GND	power:GND	  [DNP]
+sym	H3	MountingHole_Pad	Mechanical:MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad
+sym	#PWR032	+24V	power:+1V8	  [DNP]
+sym	R7	100K	0603WAF1003T5E:0603WAF1003T5E	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder  [DNP]
+sym	#PWR014	+5V_ISO	power:+5V	
+sym	#PWR09	GND	power:GND	
+sym	R2	10k	Device:R_US	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	U2	IB0505S-2W3L	IB0505S-2W3L:IB0505S-2W3L	kicad_api_lib:IB0505S-2W3L
+sym	#PWR012	GNDS	power:GNDS	
+sym	#PWR021	+5V	power:+1V2	
+sym	C12	100nF	CC0603KRX7R9BB104:CC0603KRX7R9BB104	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder  [DNP]
+sym	H1	MountingHole_Pad	Mechanical:MountingHole_Pad	MountingHole:MountingHole_3.2mm_M3_ISO7380_Pad
+sym	#PWR02	+3V3	power:+5V	
+sym	#PWR022	GND	power:GND	
+sym	#FLG08	PWR_FLAG	power:PWR_FLAG	
+sym	#PWR016	+5V	power:+5V	
+sym	L1	MWTC201610S1R0MT	MWTC201610S1R0MT:L	kicad_api_lib:MWTC201610S1R0MT
+sym	C14	22uF	GRM188R61A226ME15D:GRM188R61A226ME15D	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#PWR029	Earth	power:Earth	
+sym	C4	22pF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#PWR04	+5V	power:+5V	
+sym	C10	100nF	0402B104K500CT:0402B104K500CT	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	Q1	AP40P04Q	AP40P04Q:AP40P04Q	kicad_api_lib:AP40P04Q  [DNP]
+label:label	FB1			POWER.kicad_sch
+label:label	Feed			POWER.kicad_sch
+label:label	FB1			POWER.kicad_sch
+label:label	Feed			POWER.kicad_sch
+__FILE__	GD32F303VET6.kicad_sch	310412	1	MCU_Core
+sheet	USB_TTL_CH340	TTL_CH340.kicad_sch	d	GD32F303VET6.kicad_sch
+sheet	Motor_Comm	Motor_Comm.kicad_sch	d	GD32F303VET6.kicad_sch
+sym	#PWR041	GND	power:GND	
+sym	C29	12pF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	U6	GD32F303VET6	GD32F303VET6:GD32F303VET6_Mulit	kicad_api_lib:GD32F303VET6
+sym	#PWR043	GND	power:GND	
+sym	C19	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C16	22pF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	U6	GD32F303VET6	GD32F303VET6:GD32F303VET6_Mulit	kicad_api_lib:GD32F303VET6
+sym	C20	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C34	10uF	Device:C	Capacitor_SMD:C_0603_1608Metric  [DNP]
+sym	C35	100nF	Device:C_Small	Capacitor_SMD:C_0603_1608Metric
+sym	C31	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	#FLG010	PWR_FLAG	power:PWR_FLAG	
+sym	H5	X9254WR-04-N0SN	X9254WR-04-N0SN:220S-1_4P H=8.5MM	Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+sym	C23	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	#PWR044	+3V3	power:+3.3V	
+sym	R13	10kΩ	Device:R	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#FLG09	PWR_FLAG	power:PWR_FLAG	
+sym	C30	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	#PWR048	GND	power:GND	
+sym	C21	22pF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C26	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C28	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	#PWR051	+3V3	power:+3.3V	
+sym	#PWR050	GND	power:GND	
+sym	C25	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	#PWR042	VBAT	power:VCC	
+sym	C22	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C17	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C24	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	U6	GD32F303VET6	GD32F303VET6:GD32F303VET6_Mulit	kicad_api_lib:GD32F303VET6
+sym	Y2	XKXGI-SUA-32.768K	XKXGI-SUA-32.768K:XTAL-2	kicad_api_lib:XKXGI-SUA-32.768K
+sym	#PWR040	+3V3	power:+3.3V	
+sym	#PWR036	GND	power:GND	
+sym	R14	10kΩ	Device:R	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR038	GND	power:GND	
+sym	JP1	SolderJumper_3_Bridged12	Jumper:SolderJumper_3_Bridged12	Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm
+sym	#PWR034	+3V3	power:+3.3V	
+sym	B01	VBAT_BAT	PZ254V-11-02P:VBAT_BAT	Battery:BatteryHolder_Keystone_500  [DNP]
+sym	#PWR046	GND	power:GND	
+sym	#PWR045	VBAT	power:+BATT	
+sym	JP2	Jumper_2_Small_Open	Jumper:Jumper_2_Small_Open	Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+sym	#PWR039	GND	power:GND	
+sym	R12	1MΩ	Device:R	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	#PWR037	GND	power:GND	
+sym	Y1	TAXM8M4RDBCCT2T	TAXM8M4RDBCCT2T:YXC_YSX321SL	kicad_api_lib:TAXM8M4RDBCCT2T
+sym	C32	12pF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C18	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	C33	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric  [DNP]
+sym	SW1	SKRPACE010	SKRPACE010:SW_SPST_12_34	kicad_api_lib:SKRPACE010
+sym	R11	10kΩ	Device:R	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	C27	100nF	Device:C	Capacitor_SMD:C_0603_1608Metric
+sym	U6	GD32F303VET6	GD32F303VET6:GD32F303VET6_Mulit	kicad_api_lib:GD32F303VET6
+sym	#PWR047	+3V3	power:+3.3V	
+sym	#PWR033	+3V3	power:+3.3V	
+sym	D7	BAT54CTA	BAT54CTA:BAT54C	kicad_api_lib:BAT54CTA
+sym	#PWR035	+3V3	power:+3.3V	
+sym	#PWR049	GND	power:GND	  [DNP]
+label:label	BRAKE1_[1..4]			GD32F303VET6.kicad_sch
+label:label	OSCIN			GD32F303VET6.kicad_sch
+label:label	ADC_[0..3]			GD32F303VET6.kicad_sch
+label:label	RS485_TX			GD32F303VET6.kicad_sch
+label:label	SWDIO			GD32F303VET6.kicad_sch
+label:label	USART0_TX			GD32F303VET6.kicad_sch
+label:label	BRAKE1_1			GD32F303VET6.kicad_sch
+label:label	SWCLK			GD32F303VET6.kicad_sch
+label:label	BOOT0			GD32F303VET6.kicad_sch
+label:label	PWM1_[1..4]			GD32F303VET6.kicad_sch
+label:label	PWM1_2			GD32F303VET6.kicad_sch
+label:label	OSCOUT			GD32F303VET6.kicad_sch
+label:label	FG1_4			GD32F303VET6.kicad_sch
+label:label	USART0_RX			GD32F303VET6.kicad_sch
+label:label	PWM1_3			GD32F303VET6.kicad_sch
+label:label	DIR2_[1..4]			GD32F303VET6.kicad_sch
+label:label	USB_DN			GD32F303VET6.kicad_sch
+label:label	FG1_[1..4]			GD32F303VET6.kicad_sch
+label:label	DIR1_[1..4]			GD32F303VET6.kicad_sch
+label:label	USB_DP			GD32F303VET6.kicad_sch
+label:label	ADC_3			GD32F303VET6.kicad_sch
+label:label	RS485_DE			GD32F303VET6.kicad_sch
+label:label	BOOT1			GD32F303VET6.kicad_sch
+label:label	FG2_[1..4]			GD32F303VET6.kicad_sch
+label:label	PWM2_[1..4]			GD32F303VET6.kicad_sch
+label:label	USART0_RX			GD32F303VET6.kicad_sch
+label:label	RS485_RX			GD32F303VET6.kicad_sch
+label:label	CAN_RX			GD32F303VET6.kicad_sch
+label:label	DIR1_[1..4]			GD32F303VET6.kicad_sch
+label:label	MCU_RS232_RX			GD32F303VET6.kicad_sch
+label:label	USB_DN			GD32F303VET6.kicad_sch
+label:label	USB_DP			GD32F303VET6.kicad_sch
+label:label	FG1_2			GD32F303VET6.kicad_sch
+label:label	MCU_RS232_TX			GD32F303VET6.kicad_sch
+label:label	CAN_TX			GD32F303VET6.kicad_sch
+label:label	BRAKE2_[1..4]			GD32F303VET6.kicad_sch
+label:label	DIR1_1			GD32F303VET6.kicad_sch
+label:label	OSCOUT			GD32F303VET6.kicad_sch
+label:label	DIR1_2			GD32F303VET6.kicad_sch
+label:label	BRAKE1_3			GD32F303VET6.kicad_sch
+label:label	SWCLK			GD32F303VET6.kicad_sch
+label:label	BRAKE1_[1..4]			GD32F303VET6.kicad_sch
+label:label	NRST			GD32F303VET6.kicad_sch
+label:label	ADC_2			GD32F303VET6.kicad_sch
+label:label	ADC_0			GD32F303VET6.kicad_sch
+label:label	BOOT1			GD32F303VET6.kicad_sch
+label:label	PWM1_4			GD32F303VET6.kicad_sch
+label:label	OSC32_IN			GD32F303VET6.kicad_sch
+label:label	PWM1_[1..4]			GD32F303VET6.kicad_sch
+label:label	BRAKE1_2			GD32F303VET6.kicad_sch
+label:label	USART0_TX			GD32F303VET6.kicad_sch
+label:label	ADC_1			GD32F303VET6.kicad_sch
+label:label	GND			GD32F303VET6.kicad_sch
+label:label	FG1_1			GD32F303VET6.kicad_sch
+label:label	ADC_[0..3]			GD32F303VET6.kicad_sch
+label:label	SWDIO			GD32F303VET6.kicad_sch
+label:label	BOOT0			GD32F303VET6.kicad_sch
+label:label	BRAKE1_4			GD32F303VET6.kicad_sch
+label:label	PWM1_1			GD32F303VET6.kicad_sch
+label:label	FG1_3			GD32F303VET6.kicad_sch
+label:label	FG1_[1..4]			GD32F303VET6.kicad_sch
+label:label	DIR1_4			GD32F303VET6.kicad_sch
+label:label	OSC32_IN			GD32F303VET6.kicad_sch
+label:label	OSC32_OUT			GD32F303VET6.kicad_sch
+label:label	OSC32_OUT			GD32F303VET6.kicad_sch
+label:label	OSCIN			GD32F303VET6.kicad_sch
+label:label	NRST			GD32F303VET6.kicad_sch
+label:label	DIR1_3			GD32F303VET6.kicad_sch
+label:hierarchical_label	RS485_RX			GD32F303VET6.kicad_sch
+label:hierarchical_label	RS485_DE			GD32F303VET6.kicad_sch
+label:hierarchical_label	MCU_RS232_TX			GD32F303VET6.kicad_sch
+label:hierarchical_label	CAN_RX			GD32F303VET6.kicad_sch
+label:hierarchical_label	CAN_TX			GD32F303VET6.kicad_sch
+label:hierarchical_label	RS485_TX			GD32F303VET6.kicad_sch
+label:hierarchical_label	MCU_RS232_RX			GD32F303VET6.kicad_sch
+__FILE__	TTL_CH340.kicad_sch	405002	2	USB_TTL_CH340
+sym	#PWR093	Earth	power:Earth	
+sym	#PWR083	GND	power:GND	
+sym	L4	PCAQ2012B-900T040	PCAQ2012B-900T040:PCAQ2012B-900T040	Inductor_SMD:L_CommonModeChoke_Coilcraft_0805USB
+sym	#PWR097	+5V	power:+5V	
+sym	C50	100nF	C1005X5R1H104K050BB:C1005X5R1H104K050BB	Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+sym	#PWR082	GND	power:GND	
+sym	#PWR099	GND	power:GND	
+sym	#PWR084	+3V3	power:VDD	
+sym	U14	TPD4S012DRYR	TPD4S012DRYR:TPD4S012DRYR	Package_DFN_QFN:TPD4S012DRYR
+sym	#PWR081	+5V	power:VDD	
+sym	R34	5.1K	0402WGF5101TCE:0402WGF5101TCE	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	R31	22	0402WGF220JTCE:0402WGF220JTCE	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	D9	SD03C	SD03C:TVS-2	kicad_api_lib:SD03C
+sym	#PWR092	+3V3	power:VDD	
+sym	#PWR088	GND	power:GND	
+sym	#PWR090	GND	power:GND	
+sym	#PWR0101	+5V	power:+5V	
+sym	#PWR0100	GND	power:GND	
+sym	R32	22	0402WGF220JTCE:0402WGF220JTCE	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	R23	0	RC0603JR-130RL:RC0603JR-130RL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder  [DNP]
+sym	#PWR098	GND	power:GND	
+sym	#PWR089	+5V	power:+5V	
+sym	J1	TYPE-C-31-M-31	TYPE-C-31-M-31:TYPE-C-31-M-31	kicad_api_lib:TYPE-C 16PIN 2MD NEW(073)
+sym	#PWR096	+5V	power:VDD	
+sym	R25	0	RC0603JR-130RL:RC0603JR-130RL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	C53	4.7uF	0603X106M100NT:0603X106M100NT	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	R27	5.1K	RC0402FR-075K1L:RC0402FR-075K1L	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	R26	4.7K	RTT02472JTH:RTT02472JTH	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	#PWR091	Earth	power:Earth	
+sym	R30	4.7K	RTT02472JTH:RTT02472JTH	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	#FLG011	PWR_FLAG	power:PWR_FLAG	
+sym	C54	100nF	C1005X5R1H104K050BB:C1005X5R1H104K050BB	Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+sym	C52	1nF	CC1206MKX7RDBB102:CC1206MKX7RDBB102	Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+sym	R29	4.7K	RTT02472JTH:RTT02472JTH	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	#PWR087	+5V	power:VDD	
+sym	#PWR086	GND	power:GND	
+sym	#PWR095	GND	power:GND	
+sym	Q4	CJ3134K KF	CJ3134K KF:CJ3134K KF	Package_TO_SOT_SMD:SOT-23-3
+sym	R28	5.1K	RC0402FR-075K1L:RC0402FR-075K1L	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	FB2	100ohm@100MHz	UPZ1608E101-3R0TF:UPZ1608E101-3R0TF	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	R21	0	RC0603JR-130RL:RC0603JR-130RL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder  [DNP]
+sym	R22	0	RC0603JR-130RL:RC0603JR-130RL	Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+sym	U13	CH340E	CH340E:CH340E	kicad_api_lib:CH340E
+sym	D10	SD03C	SD03C:TVS-2	kicad_api_lib:SD03C
+sym	J2	TYPE-C 16PIN 2MD(073)	TYPE-C 16PIN 2MD(073):TYPE-C 16PIN 2MD(073)	kicad_api_lib:TYPE-C 16PIN 2MD NEW(073)
+sym	C51	100nF	C1005X5R1H104K050BB:C1005X5R1H104K050BB	Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder
+sym	#PWR094	GND	power:GND	
+sym	#PWR085	+3V3	power:VDD	
+sym	Q3	CJ3134K KF	CJ3134K KF:CJ3134K KF	Package_TO_SOT_SMD:SOT-23-3
+sym	R33	5.1K	0402WGF5101TCE:0402WGF5101TCE	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+sym	R24	4.7K	RTT02472JTH:RTT02472JTH	Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+label:label	DN			TTL_CH340.kicad_sch
+label:label	DN			TTL_CH340.kicad_sch
+label:label	CH_RX			TTL_CH340.kicad_sch
+label:label	CH_TX			TTL_CH340.kicad_sch
+label:label	DP2			TTL_CH340.kicad_sch
+label:label	DN			TTL_CH340.kicad_sch
+label:label	DN2			TTL_CH340.kicad_sch
+label:label	CH_RX			TTL_CH340.kicad_sch
+label:label	DP			TTL_CH340.kicad_sch
+label:label	DN2			TTL_CH340.kicad_sch
+label:label	DP2			TTL_CH340.kicad_sch
+label:label	CH_TX			TTL_CH340.kicad_sch
+label:label	DP			TTL_CH340.kicad_sch
+label:label	DP			TTL_CH340.kicad_sch
+label:hierarchical_label	USB_DP			TTL_CH340.kicad_sch
+label:hierarchical_label	USB_DN			TTL_CH340.kicad_sch
+label:hierarchical_label	USART0_TX			TTL_CH340.kicad_sch
+label:hierarchical_label	USART0_RX			TTL_CH340.kicad_sch
+__FILE__	Motor_Comm.kicad_sch	186498	2	Motor_Comm
+sym	#PWR075	GND	power:GND	
+sym	#PWR068	GND	power:GND	  [DNP]
+sym	H10	KF2EDGRM-3.81-4P	KF2EDGRM-3.81-4P:220S-1_4P H=8.5MM	kicad_api_lib:KF2EDGRM-3.81-4P  [DNP]
+sym	C48	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	#PWR080	GND	power:GND	
+sym	U11	TXS0104EPWR	TXS0104EPWR:TXS0104EQPWRQ1	kicad_api_lib:TXS0104EPWR
+sym	C47	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder  [DNP]
+sym	H7	KF2EDGRM-3.81-4P	KF2EDGRM-3.81-4P:220S-1_4P H=8.5MM	kicad_api_lib:KF2EDGRM-3.81-4P  [DNP]
+sym	#PWR070	GND	power:GND	  [DNP]
+sym	#PWR071	+5V	power:+5V	
+sym	#PWR079	GND	power:GND	
+sym	#PWR078	GND	power:GND	
+sym	CN7	KF2EDGRM-3.81-6P	KF2EDGRM-3.81-6P:BH6P-VH-1(LF)(SN)	kicad_api_lib:KF2EDGRM-3.81-6P
+sym	#PWR074	+24V	power:+24V	
+sym	H6	KF2EDGRM-3.81-4P	KF2EDGRM-3.81-4P:220S-1_4P H=8.5MM	kicad_api_lib:KF2EDGRM-3.81-4P  [DNP]
+sym	#PWR076	+24V	power:+24V	
+sym	#PWR066	+3V3	power:+3.3V	  [DNP]
+sym	C46	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+sym	U12	TXS0104EPWR	TXS0104EPWR:TXS0104EQPWRQ1	kicad_api_lib:TXS0104EPWR  [DNP]
+sym	CN8	KF2EDGRM-3.81-6P	KF2EDGRM-3.81-6P:BH6P-VH-1(LF)(SN)	kicad_api_lib:KF2EDGRM-3.81-6P
+sym	#PWR073	+24V	power:+24V	
+sym	#PWR065	+3V3	power:+3.3V	
+sym	#PWR067	GND	power:GND	
+sym	#PWR077	+24V	power:+24V	
+sym	C49	0.1uF	Device:C	Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder  [DNP]
+sym	CN6	KF2EDGRM-3.81-6P	KF2EDGRM-3.81-6P:BH6P-VH-1(LF)(SN)	kicad_api_lib:KF2EDGRM-3.81-6P
+sym	#PWR072	+5V	power:+5V	  [DNP]
+sym	#PWR069	GND	power:GND	
+sym	H8	KF2EDGRM-3.81-4P	KF2EDGRM-3.81-4P:220S-1_4P H=8.5MM	kicad_api_lib:KF2EDGRM-3.81-4P  [DNP]
+sym	H9	KF2EDGRM-3.81-4P	KF2EDGRM-3.81-4P:220S-1_4P H=8.5MM	kicad_api_lib:KF2EDGRM-3.81-4P  [DNP]
+sym	CN5	KF2EDGRM-3.81-6P	KF2EDGRM-3.81-6P:BH6P-VH-1(LF)(SN)	kicad_api_lib:KF2EDGRM-3.81-6P
+label:label	DIR1_[1..4]			Motor_Comm.kicad_sch
+label:label	FG2_3			Motor_Comm.kicad_sch
+label:label	PWM1_[1..4]			Motor_Comm.kicad_sch
+label:label	DIR2_2			Motor_Comm.kicad_sch
+label:label	DIR1_3			Motor_Comm.kicad_sch
+label:label	ADC_2			Motor_Comm.kicad_sch
+label:label	ADC_1			Motor_Comm.kicad_sch
+label:label	PWM1_5V_1			Motor_Comm.kicad_sch
+label:label	PWM1_4			Motor_Comm.kicad_sch
+label:label	ADC_3			Motor_Comm.kicad_sch
+label:label	DIR1_2			Motor_Comm.kicad_sch
+label:label	BRAKE2_3			Motor_Comm.kicad_sch
+label:label	FG1_3			Motor_Comm.kicad_sch
+label:label	PWM1_5V_1			Motor_Comm.kicad_sch
+label:label	BRAKE1_4			Motor_Comm.kicad_sch
+label:label	DIR1_4			Motor_Comm.kicad_sch
+label:label	PWM2_4			Motor_Comm.kicad_sch
+label:label	PWM2_3			Motor_Comm.kicad_sch
+label:label	PWM2_5V_3			Motor_Comm.kicad_sch
+label:label	FG2_[1..4]			Motor_Comm.kicad_sch
+label:label	DIR2_3			Motor_Comm.kicad_sch
+label:label	DIR2_3			Motor_Comm.kicad_sch
+label:label	PWM1_5V_2			Motor_Comm.kicad_sch
+label:label	PWM2_5V_1			Motor_Comm.kicad_sch
+label:label	FG1_1			Motor_Comm.kicad_sch
+label:label	FG2_2			Motor_Comm.kicad_sch
+label:label	PWM2_2			Motor_Comm.kicad_sch
+label:label	FG2_3			Motor_Comm.kicad_sch
+label:label	BRAKE2_4			Motor_Comm.kicad_sch
+label:label	DIR2_4			Motor_Comm.kicad_sch
+label:label	FG2_4			Motor_Comm.kicad_sch
+label:label	BRAKE2_2			Motor_Comm.kicad_sch
+label:label	DIR1_2			Motor_Comm.kicad_sch
+label:label	FG1_4			Motor_Comm.kicad_sch
+label:label	BRAKE1_1			Motor_Comm.kicad_sch
+label:label	BRAKE1_3			Motor_Comm.kicad_sch
+label:label	BRAKE1_4			Motor_Comm.kicad_sch
+label:label	DIR2_2			Motor_Comm.kicad_sch
+label:label	PWM1_5V_4			Motor_Comm.kicad_sch
+label:label	FG1_2			Motor_Comm.kicad_sch
+label:label	FG2_2			Motor_Comm.kicad_sch
+label:label	FG2_1			Motor_Comm.kicad_sch
+label:label	FG1_1			Motor_Comm.kicad_sch
+label:label	PWM1_3			Motor_Comm.kicad_sch
+label:label	PWM1_2			Motor_Comm.kicad_sch
+label:label	DIR2_[1..4]			Motor_Comm.kicad_sch
+label:label	ADC_0			Motor_Comm.kicad_sch
+label:label	BRAKE1_3			Motor_Comm.kicad_sch
+label:label	BRAKE1_2			Motor_Comm.kicad_sch
+label:label	PWM1_5V_3			Motor_Comm.kicad_sch
+label:label	PWM2_[1..4]			Motor_Comm.kicad_sch
+label:label	BRAKE1_[1..4]			Motor_Comm.kicad_sch
+label:label	ADC_3			Motor_Comm.kicad_sch
+label:label	BRAKE1_1			Motor_Comm.kicad_sch
+label:label	PWM2_5V_4			Motor_Comm.kicad_sch
+label:label	DIR1_4			Motor_Comm.kicad_sch
+label:label	DIR1_1			Motor_Comm.kicad_sch
+label:label	DIR1_1			Motor_Comm.kicad_sch
+label:label	DIR1_3			Motor_Comm.kicad_sch
+label:label	PWM1_5V_[1..4]			Motor_Comm.kicad_sch
+label:label	BRAKE2_1			Motor_Comm.kicad_sch
+label:label	ADC_0			Motor_Comm.kicad_sch
+label:label	DIR2_4			Motor_Comm.kicad_sch
+label:label	BRAKE2_[1..4]			Motor_Comm.kicad_sch
+label:label	PWM2_5V_2			Motor_Comm.kicad_sch
+label:label	PWM1_5V_2			Motor_Comm.kicad_sch
+label:label	PWM2_5V_4			Motor_Comm.kicad_sch
+label:label	DIR2_1			Motor_Comm.kicad_sch
+label:label	BRAKE2_4			Motor_Comm.kicad_sch
+label:label	PWM2_5V_[1..4]			Motor_Comm.kicad_sch
+label:label	DIR2_1			Motor_Comm.kicad_sch
+label:label	BRAKE1_2			Motor_Comm.kicad_sch
+label:label	FG1_4			Motor_Comm.kicad_sch
+label:label	BRAKE2_2			Motor_Comm.kicad_sch
+label:label	PWM2_1			Motor_Comm.kicad_sch
+label:label	FG1_3			Motor_Comm.kicad_sch
+label:label	BRAKE2_1			Motor_Comm.kicad_sch
+label:label	FG1_[1..4]			Motor_Comm.kicad_sch
+label:label	PWM1_5V_4			Motor_Comm.kicad_sch
+label:label	PWM2_5V_1			Motor_Comm.kicad_sch
+label:label	FG1_2			Motor_Comm.kicad_sch
+label:label	FG2_1			Motor_Comm.kicad_sch
+label:label	ADC_[0..3]			Motor_Comm.kicad_sch
+label:label	ADC_2			Motor_Comm.kicad_sch
+label:label	PWM1_1			Motor_Comm.kicad_sch
+label:label	PWM1_5V_3			Motor_Comm.kicad_sch
+label:label	PWM2_5V_3			Motor_Comm.kicad_sch
+label:label	ADC_1			Motor_Comm.kicad_sch
+label:label	FG2_4			Motor_Comm.kicad_sch
+label:label	PWM2_5V_2			Motor_Comm.kicad_sch
+label:label	BRAKE2_3			Motor_Comm.kicad_sch
+label:hierarchical_label	FG2_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	ADC_[0..3]			Motor_Comm.kicad_sch
+label:hierarchical_label	FG1_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	PWM1_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	BRAKE1_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	BRAKE2_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	DIR1_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	PWM2_[1..4]			Motor_Comm.kicad_sch
+label:hierarchical_label	DIR2_[1..4]			Motor_Comm.kicad_sch
