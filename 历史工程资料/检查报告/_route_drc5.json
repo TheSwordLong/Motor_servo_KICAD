@@ -1,0 +1,2361 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-26T11:19:41",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "_route_work.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                },
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U6 的焊盘 74 [GND]",
+                    "pos": {
+                        "x": 133.15,
+                        "y": 94.5
+                    },
+                    "uuid": "9951e504-901e-46ec-ae22-1b7f742940e1"
+                },
+                {
+                    "description": "B.Cu 上 C26 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 135.5,
+                        "y": 93.45
+                    },
+                    "uuid": "c4b5982d-bd5b-4b08-8c1a-83ba1ae54d3c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U6 的焊盘 49 [GND]",
+                    "pos": {
+                        "x": 135.2,
+                        "y": 81.45
+                    },
+                    "uuid": "570ec909-99a2-4285-a91b-36e211319bdb"
+                },
+                {
+                    "description": "走线 [GND] (B.Cu), 长度: 1.2097 mm",
+                    "pos": {
+                        "x": 136.3945,
+                        "y": 83.3695
+                    },
+                    "uuid": "5d0e6b53-6b66-4528-bbb6-b0d001d04324"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "B.Cu 上 C16 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 91.05
+                    },
+                    "uuid": "c65d7682-2bde-4ed4-8864-5771aafba77b"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 10 [GND]",
+                    "pos": {
+                        "x": 148.25,
+                        "y": 90.5
+                    },
+                    "uuid": "20ddbf45-90f3-42c7-978c-bb40428f8e41"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U6 的焊盘 99 [GND]",
+                    "pos": {
+                        "x": 146.2,
+                        "y": 96.55
+                    },
+                    "uuid": "39318155-eec5-4e38-a489-1460ce8745aa"
+                },
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                },
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                },
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [+5V] (F.Cu), 长度: 0.1000 mm",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 94.2
+                    },
+                    "uuid": "7bc8a461-3af7-496e-af66-650861c18c83"
+                },
+                {
+                    "description": "走线 [+5V] (F.Cu), 长度: 0.1000 mm",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 89.7
+                    },
+                    "uuid": "889337a3-3240-4c59-9427-f7343cd9ce40"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [+5V] (F.Cu), 长度: 0.1998 mm",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 94.3002
+                    },
+                    "uuid": "283d4ffc-5199-4211-a249-e9d13d127b20"
+                },
+                {
+                    "description": "走线 [+5V] (F.Cu), 长度: 1.3940 mm",
+                    "pos": {
+                        "x": 174.3768,
+                        "y": 98.5143
+                    },
+                    "uuid": "f4b58777-5af8-4401-845d-f7e13a9b390d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B9 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 107.2
+                    },
+                    "uuid": "1c4419a8-7cd1-415a-aa33-ab089508bf4d"
+                },
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B4 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 102.7
+                    },
+                    "uuid": "b0aa952a-5f7f-42d1-bcfb-148630d05181"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U6 的焊盘 50 [+3.3V]",
+                    "pos": {
+                        "x": 134.7,
+                        "y": 81.45
+                    },
+                    "uuid": "cf5fd1d9-70b8-4b65-a0a5-db64157336a1"
+                },
+                {
+                    "description": "B.Cu 上 C23 的焊盘 1 [+3.3V]",
+                    "pos": {
+                        "x": 135.725,
+                        "y": 84.25
+                    },
+                    "uuid": "18636b3d-4396-47e2-97a8-b0f7cb362bb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [+3.3V] (B.Cu), 长度: 8.5461 mm",
+                    "pos": {
+                        "x": 145.6692,
+                        "y": 75.1231
+                    },
+                    "uuid": "45f6418f-bf32-4cd5-950e-d6dd68ce41b0"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 28 [+3.3V]",
+                    "pos": {
+                        "x": 145.7,
+                        "y": 81.45
+                    },
+                    "uuid": "43f685ac-5e97-4097-bbae-04fa89c5fa82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [+3.3V] (B.Cu), 长度: 2.0250 mm",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 87.475
+                    },
+                    "uuid": "2bfb4c1f-d81d-48a8-9c11-43ddc2536de6"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 11 [+3.3V]",
+                    "pos": {
+                        "x": 148.25,
+                        "y": 90.0
+                    },
+                    "uuid": "94d90a21-683c-44ad-8965-7efbb7012c37"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 R8 的焊盘 1 [Net-(U5-FB)]",
+                    "pos": {
+                        "x": 122.0475,
+                        "y": 76.5
+                    },
+                    "uuid": "3cb95a6f-5922-4298-afef-82fcd2e6afd9"
+                },
+                {
+                    "description": "F.Cu 上 R8 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 122.7225,
+                        "y": 76.5
+                    },
+                    "uuid": "15c88704-3878-489e-8b7c-4ecbc931c837"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A4 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 107.5
+                    },
+                    "uuid": "1718d2e8-db5d-451c-aab5-75fb3e390963"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 107.84
+                    },
+                    "uuid": "910d39ab-1704-4e9d-becd-d4bbb15bcd3a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 108.0
+                    },
+                    "uuid": "955db082-783e-4163-8880-d73333125590"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 107.84
+                    },
+                    "uuid": "910d39ab-1704-4e9d-becd-d4bbb15bcd3a"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A9 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 102.4
+                    },
+                    "uuid": "61353e20-26c6-4fc6-bca8-80ea5e40d04f"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 102.06
+                    },
+                    "uuid": "a58403ee-ef83-48e9-acf8-26b0b0b2cb92"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 101.9
+                    },
+                    "uuid": "f531a4ec-73c1-43ae-af67-4e6f1af05d29"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 102.06
+                    },
+                    "uuid": "a58403ee-ef83-48e9-acf8-26b0b0b2cb92"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.1000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 R7 的焊盘 2 [Net-(U5-FB)]",
+                    "pos": {
+                        "x": 122.0475,
+                        "y": 75.58
+                    },
+                    "uuid": "154fcc91-1a0c-4fdc-a857-ae91d826297b"
+                },
+                {
+                    "description": "F.Cu 上 R7 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 122.7225,
+                        "y": 75.58
+                    },
+                    "uuid": "8f91980d-e065-49fb-b5d3-cf7114874f41"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 95.0
+                    },
+                    "uuid": "2dc82df9-45bd-476b-9962-edad78575dc0"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 94.84
+                    },
+                    "uuid": "d9c87c0a-8ad8-44af-a451-e61870a56f04"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1751 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 88.9
+                    },
+                    "uuid": "06a83438-3645-42c3-b4b6-81a643021cea"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 89.06
+                    },
+                    "uuid": "18a195f1-6e36-4018-a544-32e334bd681e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 A4 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 94.5
+                    },
+                    "uuid": "e4f7acf8-9bf6-42bd-959b-ecd61ba6457c"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 94.84
+                    },
+                    "uuid": "d9c87c0a-8ad8-44af-a451-e61870a56f04"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.2099 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 A9 [+5V]",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 89.4
+                    },
+                    "uuid": "d3ee5ce2-be7d-4b6a-9dd9-e7bfea4dc0b0"
+                },
+                {
+                    "description": "J2 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 179.07,
+                        "y": 89.06
+                    },
+                    "uuid": "18a195f1-6e36-4018-a544-32e334bd681e"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 2 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 102.95
+                    },
+                    "uuid": "a129219e-f308-4271-991f-a74f714aec03"
+                },
+                {
+                    "description": "J1 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 103.95
+                    },
+                    "uuid": "f3cd37d8-567b-4837-b4cf-2d020515b612"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 2 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 89.95
+                    },
+                    "uuid": "2f06c5d8-2a9f-4ebb-b4a1-694998b64384"
+                },
+                {
+                    "description": "J2 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 90.95
+                    },
+                    "uuid": "8dec5c41-ef3f-4198-9140-d8b55923b140"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.2000 mm; 实际 0.0000 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 1 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 106.95
+                    },
+                    "uuid": "0164a9cc-f2b0-4623-be07-3b0f1b0ab7fb"
+                },
+                {
+                    "description": "J1 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 107.95
+                    },
+                    "uuid": "acbba1ec-2d0e-4ed2-8a80-fac180d742df"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "短路了两个不同网络的项目 (网络 <无网络> 和 )",
+            "items": [
+                {
+                    "description": "J2 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 94.95
+                    },
+                    "uuid": "6276127a-9c04-4605-be39-a17e64d630c3"
+                },
+                {
+                    "description": "F.Cu 上 J2 的焊盘 1 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 93.95
+                    },
+                    "uuid": "b17a96e4-3732-4a37-9602-649368055ecf"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "覆铜区相交 (相交的填充区必须具有不同的优先级)",
+            "items": [
+                {
+                    "description": "填充区[+5V]在 F.Cu 上, 优先级 2",
+                    "pos": {
+                        "x": 173.2,
+                        "y": 88.6
+                    },
+                    "uuid": "8ed30eee-d65c-4538-90bf-1a31c71e2649"
+                },
+                {
+                    "description": "填充区[+5V]在 F.Cu 上, 优先级 2",
+                    "pos": {
+                        "x": 173.2,
+                        "y": 100.2
+                    },
+                    "uuid": "a0fd2039-bd01-4914-8c2f-cf47947be831"
+                }
+            ],
+            "severity": "error",
+            "type": "zones_intersect"
+        },
+        {
+            "description": "封装的外框有错误 (不是闭合形状)",
+            "items": [
+                {
+                    "description": "封装 U4",
+                    "pos": {
+                        "x": 121.888,
+                        "y": 96.9562
+                    },
+                    "uuid": "7bcf4220-08f6-46e1-b053-396b4228f645"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "封装的外框有错误 (不是闭合形状)",
+            "items": [
+                {
+                    "description": "封装 U4",
+                    "pos": {
+                        "x": 121.888,
+                        "y": 96.9562
+                    },
+                    "uuid": "7bcf4220-08f6-46e1-b053-396b4228f645"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 C28",
+                    "pos": {
+                        "x": 158.275,
+                        "y": 88.525
+                    },
+                    "uuid": "0622d6ee-ac5b-4d36-9e2c-4f964acc5f8a"
+                },
+                {
+                    "description": "封装 B01",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 98.935
+                    },
+                    "uuid": "884a9fd7-36ff-467a-a982-02a4720670a7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 R31",
+                    "pos": {
+                        "x": 169.25,
+                        "y": 92.99
+                    },
+                    "uuid": "08b6cb46-4f31-4ec3-9bcd-a35c1d427859"
+                },
+                {
+                    "description": "封装 B01",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 98.935
+                    },
+                    "uuid": "884a9fd7-36ff-467a-a982-02a4720670a7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 R30",
+                    "pos": {
+                        "x": 169.25,
+                        "y": 91.0
+                    },
+                    "uuid": "7efc34ab-801a-49ae-a064-a29109703a5d"
+                },
+                {
+                    "description": "封装 B01",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 98.935
+                    },
+                    "uuid": "884a9fd7-36ff-467a-a982-02a4720670a7"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 B01",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 98.935
+                    },
+                    "uuid": "884a9fd7-36ff-467a-a982-02a4720670a7"
+                },
+                {
+                    "description": "封装 C15",
+                    "pos": {
+                        "x": 155.33,
+                        "y": 84.25
+                    },
+                    "uuid": "93018149-05e1-4da3-84ff-96f0ea64350b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "封装 B01",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 98.935
+                    },
+                    "uuid": "884a9fd7-36ff-467a-a982-02a4720670a7"
+                },
+                {
+                    "description": "封装 Y1",
+                    "pos": {
+                        "x": 155.28,
+                        "y": 81.25
+                    },
+                    "uuid": "98f21af5-e4f9-4fa2-9acb-61c5c792b715"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                },
+                {
+                    "description": "F.Cu 上 C52 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 173.6375,
+                        "y": 99.5
+                    },
+                    "uuid": "58c09b08-cee5-4e6a-b1c5-09bc4951ca1a"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "缓释热焊盘 (花焊盘) 与填充区的连接不完整 (层 F.Cu; 填充区 最小引线数量 2; 实际 1)",
+            "items": [
+                {
+                    "description": "填充区[GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 182.998202,
+                        "y": 59.5
+                    },
+                    "uuid": "dcb7de4d-9247-42f1-83fa-aa87be65f543"
+                },
+                {
+                    "description": "F.Cu 上 U13 的焊盘 3 [GND]",
+                    "pos": {
+                        "x": 170.15,
+                        "y": 104.75
+                    },
+                    "uuid": "0a8b36fb-98c4-4a1e-a047-4c0fcc97c81e"
+                }
+            ],
+            "severity": "error",
+            "type": "starved_thermal"
+        },
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "J1 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 103.95
+                    },
+                    "uuid": "f3cd37d8-567b-4837-b4cf-2d020515b612"
+                },
+                {
+                    "description": "F.Cu 上 J1 的焊盘 2 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 102.95
+                    },
+                    "uuid": "a129219e-f308-4271-991f-a74f714aec03"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "J1 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 107.95
+                    },
+                    "uuid": "acbba1ec-2d0e-4ed2-8a80-fac180d742df"
+                },
+                {
+                    "description": "F.Cu 上 J1 的焊盘 1 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 106.95
+                    },
+                    "uuid": "0164a9cc-f2b0-4623-be07-3b0f1b0ab7fb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "J2 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 90.95
+                    },
+                    "uuid": "8dec5c41-ef3f-4198-9140-d8b55923b140"
+                },
+                {
+                    "description": "F.Cu 上 J2 的焊盘 2 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 89.95
+                    },
+                    "uuid": "2f06c5d8-2a9f-4ebb-b4a1-694998b64384"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "顶层阻焊开窗区域与不同网络的项目相连",
+            "items": [
+                {
+                    "description": "J2 的 矩形 [<no net>], 位于 F.Cu",
+                    "pos": {
+                        "x": 180.07,
+                        "y": 94.95
+                    },
+                    "uuid": "6276127a-9c04-4605-be39-a17e64d630c3"
+                },
+                {
+                    "description": "F.Cu 上 J2 的焊盘 1 [<no net>]",
+                    "pos": {
+                        "x": 181.82,
+                        "y": 93.95
+                    },
+                    "uuid": "b17a96e4-3732-4a37-9602-649368055ecf"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Isolated copper fill",
+            "items": [
+                {
+                    "description": "填充区[+3.3V]在 F.Cu 上, 优先级 2",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 88.2
+                    },
+                    "uuid": "c0515882-1a8b-40e5-963c-4c38a0100ecd"
+                }
+            ],
+            "severity": "warning",
+            "type": "isolated_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 105.5325,
+                        "y": 124.02
+                    },
+                    "uuid": "4e2ec073-4be5-4022-9277-52c95541a1ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H6 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 121.2125,
+                        "y": 114.38
+                    },
+                    "uuid": "52ec8086-71d5-4619-babf-f7f94d2b1682"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H12 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 112.1025,
+                        "y": 63.77
+                    },
+                    "uuid": "7434c072-7dcb-4242-8664-1b38aa1b209e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H12 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 127.7825,
+                        "y": 54.13
+                    },
+                    "uuid": "f2189bdb-82d3-49bd-bf4d-01ee8fcdd555"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H10 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 147.9875,
+                        "y": 63.77
+                    },
+                    "uuid": "38fd4242-8c99-43b1-b286-f29b8b614b34"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H10 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 163.6675,
+                        "y": 54.13
+                    },
+                    "uuid": "3f3d498d-3c49-49c2-a4dd-9203419e9b37"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H13 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 94.16,
+                        "y": 63.77
+                    },
+                    "uuid": "73d8152e-00d1-4557-92f5-d6baaa001a23"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H13 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 109.84,
+                        "y": 54.13
+                    },
+                    "uuid": "129d364e-321c-41cd-927e-fb9d4cdc90a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 159.66,
+                        "y": 124.42
+                    },
+                    "uuid": "9390b50a-b191-4ed1-b7a8-be0ce076a7ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H9 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 175.34,
+                        "y": 114.78
+                    },
+                    "uuid": "fedc527e-0c8e-4bf5-8351-cf34924b9b80"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN4 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 165.93,
+                        "y": 63.72
+                    },
+                    "uuid": "36873d5e-262b-45f6-8be9-43d934aeb20a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN4 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 174.87,
+                        "y": 54.13
+                    },
+                    "uuid": "8f3b5478-6fe3-429b-8d6f-dfbbf9b0eaec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H7 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 123.575,
+                        "y": 124.22
+                    },
+                    "uuid": "d5ae6018-ac59-4ad1-b201-a1c36c56cc90"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H7 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 139.255,
+                        "y": 114.58
+                    },
+                    "uuid": "f8d7dfc7-93c5-4163-a42d-9cc74c5c1558"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H8 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 141.6175,
+                        "y": 124.52
+                    },
+                    "uuid": "5a1fbd7a-0357-4a23-bbbe-941dd790f3c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H8 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 157.2975,
+                        "y": 114.88
+                    },
+                    "uuid": "6eeecff2-ffb8-4708-9a00-05067a98641e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 85.38,
+                        "y": 73.5
+                    },
+                    "uuid": "5b5ca7e1-9bac-4f4f-81bf-d85c84cb5660"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN1 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 95.82,
+                        "y": 84.1
+                    },
+                    "uuid": "6bf2323e-1f8b-4ef5-b033-dcf75f2bbf4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H11 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 130.045,
+                        "y": 63.77
+                    },
+                    "uuid": "d66562ac-65e7-4bc1-b54b-fac7a7e82584"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H11 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 145.725,
+                        "y": 54.13
+                    },
+                    "uuid": "54c8b042-3736-48aa-9673-accbe776a8e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H2 的参考字段",
+                    "pos": {
+                        "x": 181.5,
+                        "y": 59.2
+                    },
+                    "uuid": "1a772cc6-7252-441d-93fc-1a9a1ddfcfa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "H1 的参考字段",
+                    "pos": {
+                        "x": 89.5,
+                        "y": 59.2
+                    },
+                    "uuid": "a9179e36-2cbf-41eb-97ce-d55a997885ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 94.23,
+                        "y": 123.795
+                    },
+                    "uuid": "c9c257a1-d4b8-45f1-ba4e-75be702ef4ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Edge.Cuts 上的 矩形",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 59.0
+                    },
+                    "uuid": "3203adcd-7932-4be1-a454-b6d325d7a660"
+                },
+                {
+                    "description": "CN2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 103.17,
+                        "y": 114.205
+                    },
+                    "uuid": "b1eaef0a-06ad-4ce7-a214-3cd9e039402a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H6 的参考字段",
+                    "pos": {
+                        "x": 113.3725,
+                        "y": 113.72
+                    },
+                    "uuid": "4ac185e8-2627-43af-b206-9e5bbf4279b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H12 的参考字段",
+                    "pos": {
+                        "x": 119.9425,
+                        "y": 64.43
+                    },
+                    "uuid": "f4fe98e0-bbc4-4dae-8827-c139e8f5c373"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H10 的参考字段",
+                    "pos": {
+                        "x": 155.8275,
+                        "y": 64.43
+                    },
+                    "uuid": "192547b4-f822-4c72-9c0b-eeb21beb25aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H13 的参考字段",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 64.43
+                    },
+                    "uuid": "ac731ff2-81e5-4a51-a8ee-231e4578e9d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H9 的参考字段",
+                    "pos": {
+                        "x": 167.5,
+                        "y": 114.12
+                    },
+                    "uuid": "9234efeb-bf93-4108-b2c4-0bf44602ed72"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "D1 的参考字段",
+                    "pos": {
+                        "x": 93.1,
+                        "y": 72.0787
+                    },
+                    "uuid": "cc969204-311e-42d7-9128-607276571fe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "D8 的参考字段",
+                    "pos": {
+                        "x": 169.5,
+                        "y": 96.618
+                    },
+                    "uuid": "11098b94-000c-4773-948c-b9550b0394e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "U3 的参考字段",
+                    "pos": {
+                        "x": 112.192,
+                        "y": 94.6502
+                    },
+                    "uuid": "bf1fdba9-523e-4270-aa8b-ec69a66ca6b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "CN4 的参考字段",
+                    "pos": {
+                        "x": 176.0,
+                        "y": 63.4
+                    },
+                    "uuid": "966e4d2e-e827-4881-a5bb-62fc992de5e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H7 的参考字段",
+                    "pos": {
+                        "x": 131.415,
+                        "y": 113.92
+                    },
+                    "uuid": "9bb82002-b3bc-474a-8c79-e7dc265dee66"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H8 的参考字段",
+                    "pos": {
+                        "x": 149.4575,
+                        "y": 114.22
+                    },
+                    "uuid": "ee637c3e-26e8-403c-ae45-ba0082278c3c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "D7 的参考字段",
+                    "pos": {
+                        "x": 169.4,
+                        "y": 87.6
+                    },
+                    "uuid": "e206076e-efba-4b70-b481-bb9b5be25b29"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "CN1 的参考字段",
+                    "pos": {
+                        "x": 84.82,
+                        "y": 78.8
+                    },
+                    "uuid": "822eed5c-5049-4424-8cf6-05917b76a232"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "H11 的参考字段",
+                    "pos": {
+                        "x": 137.885,
+                        "y": 64.43
+                    },
+                    "uuid": "1d9c4513-9d67-41ca-8fe3-908eb2e9d874"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "L2 的参考字段",
+                    "pos": {
+                        "x": 112.05,
+                        "y": 66.676
+                    },
+                    "uuid": "5e083b17-138f-4449-b772-0841a8c743e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "Y2 的参考字段",
+                    "pos": {
+                        "x": 155.275,
+                        "y": 86.06
+                    },
+                    "uuid": "1b49dcf9-0dbf-4d24-a1c1-a7304cbac7ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "U6 的参考字段",
+                    "pos": {
+                        "x": 131.7,
+                        "y": 89.0
+                    },
+                    "uuid": "fd9a9ad5-fa1b-48d7-b438-9d1c5584a713"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "CN2 的参考字段",
+                    "pos": {
+                        "x": 98.7,
+                        "y": 113.485
+                    },
+                    "uuid": "4ce9ad6b-e592-4240-a1b9-32c7b2972530"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "U11 的参考字段",
+                    "pos": {
+                        "x": 142.5,
+                        "y": 112.61
+                    },
+                    "uuid": "2dff4edb-7f07-4e5b-bfa3-7613e76e71ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "文字高度超出范围 (<电路板配置> 中的 \"丝印文本高度\" 约束 最小高度 0.8000 mm; 实际 0.7620 mm)",
+            "items": [
+                {
+                    "description": "U12 的参考字段",
+                    "pos": {
+                        "x": 142.75,
+                        "y": 66.14
+                    },
+                    "uuid": "5aaf864b-3290-4c43-871a-aa398f0f1d06"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Y2 的参考字段",
+                    "pos": {
+                        "x": 155.275,
+                        "y": 86.06
+                    },
+                    "uuid": "1b49dcf9-0dbf-4d24-a1c1-a7304cbac7ba"
+                },
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R31 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 169.082379,
+                        "y": 92.61
+                    },
+                    "uuid": "1008644e-2f54-48f4-9ed7-b840cb4b7412"
+                },
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R31 的参考字段",
+                    "pos": {
+                        "x": 169.25,
+                        "y": 94.2
+                    },
+                    "uuid": "7edd2f9b-3a85-4e60-a51f-5a140e15e887"
+                },
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "R30 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 169.082379,
+                        "y": 91.38
+                    },
+                    "uuid": "eda7ea7e-4114-4063-b97d-d84b6f49fca0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "D7 的参考字段",
+                    "pos": {
+                        "x": 169.4,
+                        "y": 87.6
+                    },
+                    "uuid": "e206076e-efba-4b70-b481-bb9b5be25b29"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R30 的参考字段",
+                    "pos": {
+                        "x": 169.25,
+                        "y": 89.83
+                    },
+                    "uuid": "4e5d0595-a3a1-4cc1-a579-d1a999a2086b"
+                },
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "Y2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 153.555,
+                        "y": 86.78
+                    },
+                    "uuid": "cc3a2c8c-f824-40b5-b203-b88748886ad2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Y2 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 156.995,
+                        "y": 88.72
+                    },
+                    "uuid": "7e906829-ea48-4280-9dca-8a8b4436d33c"
+                },
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "H5 的参考字段",
+                    "pos": {
+                        "x": 182.1,
+                        "y": 80.25
+                    },
+                    "uuid": "bb32698e-64f7-4f41-81e1-c6292c3f4d68"
+                },
+                {
+                    "description": "SW1 的参考字段",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 80.5
+                    },
+                    "uuid": "d0b5d320-4b24-4a4b-8eda-4c69c8e7de1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "R5 的参考字段",
+                    "pos": {
+                        "x": 120.8525,
+                        "y": 66.3
+                    },
+                    "uuid": "9847e916-1206-4f04-b497-088037f9202e"
+                },
+                {
+                    "description": "R5 的 线段, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 120.734879,
+                        "y": 66.87
+                    },
+                    "uuid": "f4c33b5d-b25c-481d-8deb-deca374a2928"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "F.Cu 上 R30 的焊盘 2 [/MCU_Core/USB_TTL_CH340/DP2]",
+                    "pos": {
+                        "x": 169.8475,
+                        "y": 91.0
+                    },
+                    "uuid": "5a9ee839-7862-4e8a-aede-70a041cf857c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "F.Cu 上 C15 的焊盘 1 [GND]",
+                    "pos": {
+                        "x": 156.1925,
+                        "y": 84.25
+                    },
+                    "uuid": "3d6ae54d-ed52-4546-b6e7-6237b2d76e9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "B01 的 弧线, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 162.3065,
+                        "y": 88.9528
+                    },
+                    "uuid": "c95000d9-f442-4e65-8bc7-b197b81d5c11"
+                },
+                {
+                    "description": "F.Cu 上 R31 的焊盘 1 [/MCU_Core/USB_DM]",
+                    "pos": {
+                        "x": 168.6525,
+                        "y": 92.99
+                    },
+                    "uuid": "8c1fff49-91f3-4126-a91a-be36cb1de722"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 35 [/MCU_Core/TIMER2_CH2-PWM3]",
+                    "pos": {
+                        "x": 142.2,
+                        "y": 81.45
+                    },
+                    "uuid": "be89cd56-daab-4a42-9d8f-9fae975ab978"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 36 [/MCU_Core/TIMER2_CH3-PWM4]",
+                    "pos": {
+                        "x": 141.7,
+                        "y": 81.45
+                    },
+                    "uuid": "47323c37-1e85-4bde-89ea-11a9353eb436"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 34 [/MCU_Core/PC15]",
+                    "pos": {
+                        "x": 142.7,
+                        "y": 81.45
+                    },
+                    "uuid": "05126c65-0624-456b-805c-016e0d21dd1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 33 [/MCU_Core/PC14]",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 81.45
+                    },
+                    "uuid": "a0fea9f4-4898-411d-bab2-417bc84ae5c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 32 [/MCU_Core/TIMER2_CH1-PWM2]",
+                    "pos": {
+                        "x": 143.7,
+                        "y": 81.45
+                    },
+                    "uuid": "865480d6-94c1-464b-8625-395e389867e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "JP2 的参考字段",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 81.42
+                    },
+                    "uuid": "5b2cd345-33b6-464a-b48f-5eebdf8eec92"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 31 [/MCU_Core/TIMER2_CH0-PWM1]",
+                    "pos": {
+                        "x": 144.2,
+                        "y": 81.45
+                    },
+                    "uuid": "d3bfa274-503a-4ed5-962d-53091cc775bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Y1 的 多边形, 位于 F.Silkscreen",
+                    "pos": {
+                        "x": 153.28,
+                        "y": 80.25
+                    },
+                    "uuid": "498d8bba-eff1-461c-bd4d-18eb30269b5c"
+                },
+                {
+                    "description": "F.Cu 上 R10 的焊盘 2 [/MCU_Core/OSCOUT]",
+                    "pos": {
+                        "x": 152.455,
+                        "y": 80.0875
+                    },
+                    "uuid": "0801be20-d862-4d33-b62d-6088003c9e14"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "C43 的参考字段",
+                    "pos": {
+                        "x": 173.75,
+                        "y": 78.6
+                    },
+                    "uuid": "96cf1f6c-fae3-4aca-80b5-ecee41551efe"
+                },
+                {
+                    "description": "B.Cu 上 U9 的焊盘 4 [Net-(U9-VIB)]",
+                    "pos": {
+                        "x": 172.4518,
+                        "y": 79.56
+                    },
+                    "uuid": "debebb78-19fa-4ba8-8e5c-3001f3d9d05f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R17 的参考字段",
+                    "pos": {
+                        "x": 169.7843,
+                        "y": 66.0175
+                    },
+                    "uuid": "470fa1c2-8a2c-4875-9567-e54a93bd7c58"
+                },
+                {
+                    "description": "B.Cu 上 U10 的焊盘 7 [/RS485/RS485B]",
+                    "pos": {
+                        "x": 170.4193,
+                        "y": 66.6125
+                    },
+                    "uuid": "5e354126-0ff3-4dea-ba66-830b8430eede"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "R17 的参考字段",
+                    "pos": {
+                        "x": 169.7843,
+                        "y": 66.0175
+                    },
+                    "uuid": "470fa1c2-8a2c-4875-9567-e54a93bd7c58"
+                },
+                {
+                    "description": "B.Cu 上 U10 的焊盘 6 [/RS485/RS485A]",
+                    "pos": {
+                        "x": 169.1493,
+                        "y": 66.6125
+                    },
+                    "uuid": "9625efda-6495-4dd1-853e-beccfcc6740e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
