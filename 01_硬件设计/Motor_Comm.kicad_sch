@@ -4274,7 +4274,7 @@
 		)
 		(uuid "51cda60c-075c-42d2-b6dd-7cd4d4f8b42a")
 	)
-	(text "CN5～CN8 对应电机 1～4。每个接口的 1～6 脚依次为 PWM、BRAKE、DIR、FG、+24V、GND。\nU15（TXS0104E）将四路 PWM 从 3.3 V 转至 5 V。PD11 控制 Motor_start，高电平使能。R41 下拉，默认禁用。\n电机侧 PWM、DIR、BRAKE 内部上拉至 5 V。PWM 高电平停止，BRAKE 低电平制动。\n\n上电时先保持 PWM 停止，设定方向并保持制动，再使能 U15。启动时释放制动，换向前先停车。\n+3V3 稳定且主控引脚为高阻时，BRAKE 输入上拉，反相器将电机端拉低。\n若 24 V 先到或 +3V3 掉电，无法保证制动。带载保持能力需实测，LED 仅显示控制命令。\n\nU16、H6～H10 为备用，不出板。H10 的 1、2 脚留空，PC0 检测 24 V，PC1 检测 J2 的 VBUS。"
+	(text "CN5～CN8 对应电机 1～4。每个接口的 1～6 脚依次为 PWM、BRAKE、DIR、FG、+24V、GND。\nU15（TXS0104E）将四路 PWM 从 3.3 V 转至 5 V。PD11 控制 Motor_start，高电平使能。R41 下拉，默认禁用。\n电机侧 PWM、DIR、BRAKE 内部上拉至 5 V。PWM 高电平停止，BRAKE 低电平制动。\n\n上电时先保持 PWM 停止，设定方向并保持制动，再使能 U15。启动时释放制动，换向前先停车。\n+3V3 稳定且主控引脚为高阻时，BRAKE 输入上拉，反相器将电机端拉低。\n若 24 V 先到或 +3V3 掉电，无法保证制动。带载保持能力需实测，LED 仅显示控制命令。\n\nU16、H6～H10 为备用，不出板。H10 的 1、2 脚留空，PC0 检测 24 V，PC1 未连接。"
 		(exclude_from_sim no)
 		(at 300 25 0)
 		(effects

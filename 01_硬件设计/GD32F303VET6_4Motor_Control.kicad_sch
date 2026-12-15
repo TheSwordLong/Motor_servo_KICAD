@@ -53,7 +53,7 @@
 		)
 		(uuid "a5d35315-5014-467d-b623-e706d4e980a6")
 	)
-	(text "主控与电机\nMCU_Core    U7 负责四轴控制，U8 接 SPI0。\nMotor_Comm    CN5～CN8 依次连接电机 1～4。\nPD11 控制 PWM 使能，PA15 控制状态灯 D21。\n电机轴每转一圈，FG 输出 6 个脉冲。\n\n通信接口\nJ1    CH340N 转串口，连接 USART2（PD8、PD9）。\nJ2    主控原生 USB，PA8 控制上拉，PC1 检测 VBUS。\nCN4    编码器共用 RS485，PA1 切换收发方向。\n本板按总线端点装配，R27 为 120 Ω。\n\n装配范围\nCN2、CN3 和 WiFi_OTA 为备用功能，均不出板。\n电机 5～8 路及隔离电源、隔离通信支路不出板。\nDNP 表示默认不装。FG 的 C72～C75 保留焊盘。\n各路 DIR 和 BRAKE 指示灯显示控制命令，实际转速由 FG 反馈。"
+	(text "主控与电机\nMCU_Core    U7 负责四轴控制，U8 接 SPI0。\nMotor_Comm    CN5～CN8 依次连接电机 1～4。\nPD11 控制 PWM 使能，PA15 控制状态灯 D21。\n电机轴每转一圈，FG 输出 6 个脉冲。\n\n通信接口\nJ1    CH340N 转串口，连接 USART2（PD8、PD9）。\nJ2    主控原生 USB，PA8 控制 D+ 上拉，PC1 未连接。\nCN4    编码器共用 RS485，PA1 切换收发方向。\n本板按总线端点装配，R27 为 120 Ω。\n\n装配范围\nCN2、CN3 和 WiFi_OTA 为备用功能，均不出板。\n电机 5～8 路及隔离电源、隔离通信支路不出板。\nDNP 表示默认不装。FG 的 C72～C75 保留焊盘。\n各路 DIR 和 BRAKE 指示灯显示控制命令，实际转速由 FG 反馈。"
 		(exclude_from_sim no)
 		(at 270 27 0)
 		(effects

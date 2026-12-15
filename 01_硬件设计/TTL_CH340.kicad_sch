@@ -11286,7 +11286,7 @@
 		)
 		(uuid "ebe9f18b-c6ec-4952-a39b-ee50d634bfbc")
 	)
-	(text "USB-13   J2 CC 下拉 / VBUS 检测"
+	(text "USB-13   J2 CC 下拉"
 		(exclude_from_sim no)
 		(at 527 229 0)
 		(effects
@@ -11371,7 +11371,7 @@
 		)
 		(uuid "4d9dd42d-70bb-4a65-ab78-e771394b980d")
 	)
-	(text "J1 用于 USART2 串口通信，J2 用于 GD32 原生 USB。两路数据独立。\nJ1、J2 的 VBUS 分别经 U24、U25 接入 +5V，与 U5 的板载 5 V 支路汇合。\n仅用 USB 供电时，电机接口没有 24 V 电源。\n\nJ1、J2 的信号地接 GND，外壳固定脚 MH1～MH4 接 Earth。\nC64（1 nF）和 FB2 并接在两地之间，FB2 使两地直流相通。\n布板时 D18 靠近 J1，D20 靠近 J2，每个接口的 CC1、CC2 独立下拉。\n\n调试时检查正反插枚举、插拔浪涌、双口同时接入及外部 24 V 供电。\nTP_VBUS1、TP_VBUS2 分别测量两个接口的输入电压。"
+	(text "J1 用于 USART2 串口通信，J2 用于 GD32 原生 USB。两路数据独立。\nJ1、J2 的 VBUS 分别经 U24、U25 接入 +5V，与 U5 的板载 5 V 支路汇合。\n仅用 USB 供电时，电机接口没有 24 V 电源。\n\nJ1、J2 的信号地接 GND，外壳固定脚 MH1～MH4 接 Earth。\nC64（1 nF）和 FB2 并接在两地之间，FB2 使两地直流相通。\n布板时 D18 靠近 J1，D20 靠近 J2，每个接口的 CC1、CC2 独立下拉。\n\n调试时检查正反插枚举、插拔浪涌、双口同时接入及外部 24 V 供电。\nTP_VBUS1、TP_VBUS2 分别测量两个接口的输入电压，TP_GND_USB1 为测量参考地。"
 		(exclude_from_sim no)
 		(at 28 214 0)
 		(effects
@@ -11569,7 +11569,7 @@
 		)
 		(uuid "d990b54f-a155-4d90-8610-86bffc352b1b")
 	)
-	(text "J2 采用首韩 TYPE-C 16PIN 2MD(073)。D20 为 PRTR5V0U2X，1 脚接 GND，4 脚接 USB2_VBUS。\nD+ 经 R63 接 PA12，D− 经 R64 接 PA11，两路各串联 22 Ω。\nPA8 通过 R65（1.5 kΩ）控制 D+ 上拉。VBUS 检测见 USB-13。"
+	(text "J2 采用首韩 TYPE-C 16PIN 2MD(073)。D20 为 PRTR5V0U2X，1 脚接 GND，4 脚接 USB2_VBUS。\nD+ 经 R63 接 PA12，D− 经 R64 接 PA11，两路各串联 22 Ω。\nPA8 通过 R65（1.5 kΩ）控制 D+ 上拉。CC 下拉见 USB-13。"
 		(exclude_from_sim no)
 		(at 501 184 0)
 		(effects
@@ -11581,7 +11581,7 @@
 		)
 		(uuid "ddba2986-a416-4632-ab1f-049454a8cb0b")
 	)
-	(text "R79、R80 分别将 CC1、CC2 下拉 5.1 kΩ。R81、R82 分压，C76 滤波。VBUS 为 5 V 时，PC1 约为 2.02 V。\n确认 J2 的 VBUS 有效且 USB 就绪后再置高 PA8。拔线后将 PA8 设为高阻，检查掉电时是否有电流倒灌。"
+	(text "R79、R80 分别将 CC1、CC2 通过 5.1 kΩ 电阻接至 GND。\nJ2 未配置 VBUS 检测电路。测量 USB2_VBUS 时，使用 TP_VBUS2 和 TP_GND_USB1。"
 		(exclude_from_sim no)
 		(at 527 291 0)
 		(effects

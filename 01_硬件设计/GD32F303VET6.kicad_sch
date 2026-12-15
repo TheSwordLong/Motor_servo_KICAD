@@ -7786,7 +7786,7 @@
 		)
 		(uuid "456a49a5-f64a-477e-b9cc-11ab0f94bd73")
 	)
-	(text "PC1 仍用于 J2 的 VBUS 检测。\n两路采样独立，PC0 配置为模拟输入。"
+	(text "PC0 配置为模拟输入，采样 24 V 母线电压。\nPC1（16 脚）未连接。"
 		(exclude_from_sim no)
 		(at 175 64 0)
 		(effects
@@ -7875,7 +7875,7 @@
 		)
 		(uuid "a51b95a8-1e4d-4c7b-aae4-cd00ca08adaf")
 	)
-	(text "电机控制\nPC6～PC9 输出 PWM1～4，使用 TIMER7 的通道 0～3。\nPD11 驱动 Motor_start，初始化时保持低电平。\nBRAKE1～4 依次接 PE13、PC4、PD2、PB5。\nDIR1～4 依次接 PE15、PC5、PD3、PB8。\nFG1～4 依次接 PB10、PE11、PB4、PE0。\nFG4 接 PE0 的 TIMER3_ETI，固件需按本页配置 PWM 和 FG。\n释放 JTAG 引脚，保留 PA13、PA14 的 SWD 功能。\n\n状态灯与存储\nPA15 接 D21，低电平点亮。详见 MOT-08。\nSPI0 使用 PA4 片选、PA5 时钟、PA6 输入、PA7 输出。\nU8（GD25Q16ESIGR）的时钟网络名为 MCU_SPI_SLK。\n\nUSB 与串口\nJ1 串口桥接 PD8、PD9。J2 的 D− 接 PA11，D+ 接 PA12。\nPA8 控制 D+ 上拉，PC1 通过分压检测 J2 的 VBUS。\nUSART1 的 PA2 发送、PA3 接收，PA1 控制 RS485 方向。"
+	(text "电机控制\nPC6～PC9 输出 PWM1～4，使用 TIMER7 的通道 0～3。\nPD11 驱动 Motor_start，初始化时保持低电平。\nBRAKE1～4 依次接 PE13、PC4、PD2、PB5。\nDIR1～4 依次接 PE15、PC5、PD3、PB8。\nFG1～4 依次接 PB10、PE11、PB4、PE0。\nFG4 接 PE0 的 TIMER3_ETI，固件需按本页配置 PWM 和 FG。\n释放 JTAG 引脚，保留 PA13、PA14 的 SWD 功能。\n\n状态灯与存储\nPA15 接 D21，低电平点亮。详见 MOT-08。\nSPI0 使用 PA4 片选、PA5 时钟、PA6 输入、PA7 输出。\nU8（GD25Q16ESIGR）的时钟网络名为 MCU_SPI_SLK。\n\nUSB 与串口\nJ1 串口桥接 PD8、PD9。J2 的 D− 接 PA11，D+ 接 PA12。\nPA8 控制 D+ 上拉。J2 未配置 VBUS 检测电路。\nUSART1 的 PA2 发送、PA3 接收，PA1 控制 RS485 方向。"
 		(exclude_from_sim no)
 		(at 355 112 0)
 		(effects
