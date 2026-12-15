@@ -2241,7 +2241,7 @@
 		)
 		(uuid "1c673f29-9d3c-4071-b389-66cb2c547f9b")
 	)
-	(text "C68=10uF、C70=100nF：3V3 去耦。\nR68=10k、C69=1uF：EN 延时。\nSW2：复位 ESP；沿用板上 +3V3。"
+	(text "U26 使用板上 +3V3，C68（10 µF）、C70（100 nF） 就近去耦。\nR68（10 kΩ）与 C69（1 µF）构成 EN 延时。\n按下 SW2 将 EN 拉低，复位 ESP32-C3。"
 		(exclude_from_sim no)
 		(at 177 130 0)
 		(effects
@@ -2266,7 +2266,7 @@
 		)
 		(uuid "56a086dc-57a7-46e2-aac8-279f13332c72")
 	)
-	(text "U26：ESP32-C3-WROOM-02-N4。\nGPIO4 / 3 脚 TX → GD32 PA10 / 69 RX。\nGD32 PA9 / 68 TX → GPIO5 / 4 脚 RX。\nGD32 使用 USART0；UART 为 3.3V 直连。\nGPIO10 当前未接，不控制 GD32 NRST。\n9 / 19 脚接地；其余不用引脚保留 NC。"
+	(text "U26 为 ESP32-C3-WROOM-02-N4，使用 3.3 V 串口。\nGD32 的 PA9（USART0_TX）接 U26 的 GPIO5（4 脚）。\nGD32 的 PA10（USART0_RX）接 U26 的 GPIO4（3 脚）。\nESP 固件需将接收、发送分别映射到 GPIO5、GPIO4。\nU26 的 9、19 脚接 GND。GPIO10 未接主控 NRST。"
 		(exclude_from_sim no)
 		(at 20 106 0)
 		(effects
@@ -2278,7 +2278,7 @@
 		)
 		(uuid "919a1b37-febc-4992-b49a-df4399c6881f")
 	)
-	(text "R66 / R67：CC1 / CC2 各 5.1k 下拉。\nR69 / R70：USB 串联 22Ω，靠近模块。\nD+ → GPIO19 / 14；D- → GPIO18 / 13。\nVBUS 未接，使用时须由板卡供电。\n当前无外置 USB ESD；本页全部不装配。"
+	(text "J3 用于 U26 原生 USB 下载。VBUS 未接，需由板上 +3V3 供电。\nCC1、CC2 分别经 R66、R67 下拉 5.1 kΩ。\nD+ 经 R69 接 GPIO19，D− 经 R70 接 GPIO18。两路各串联 22 Ω。\nJ3 外壳接 Earth，信号地接 GND。此口未设外置 USB 静电防护。"
 		(exclude_from_sim no)
 		(at 170 236 0)
 		(effects
@@ -2303,7 +2303,7 @@
 		)
 		(uuid "a428263a-e33b-46b7-9cc4-d132b88a11c4")
 	)
-	(text "备用页：原理图保留，元件排除 PCB / BOM。\nOTA/IAP 规划：网络 → ESP → UART → GD32 / U8 → Bootloader；升级固件尚未实现。"
+	(text "WIFI-05  升级路径与装配说明【DNP】\n本页器件均不装配，已从 PCB 和 BOM 排除。启用前应核对 3.3 V 供电余量、天线净空与串口映射。\n规划路径为 Wi-Fi 下载 → U26 → USART0 → GD32 引导程序。U8 可暂存固件，升级与回滚功能需另行实现。"
 		(exclude_from_sim no)
 		(at 16 286 0)
 		(effects
@@ -2315,7 +2315,7 @@
 		)
 		(uuid "e7097a72-681d-4ce2-86a3-fb194de47747")
 	)
-	(text "R71 / R72 / R73：各 10k 启动上拉。\n正常 GPIO9 高；下载时拉低。\n按住 BOOT → 按放 RESET → 松开 BOOT。"
+	(text "R71、R72、R73 各用 10 kΩ 上拉 GPIO2、GPIO8、GPIO9。\n正常启动时 GPIO9 为高。进入下载模式时按住 SW3，\n按下并松开 SW2，再松开 SW3。"
 		(exclude_from_sim no)
 		(at 302 123 0)
 		(effects

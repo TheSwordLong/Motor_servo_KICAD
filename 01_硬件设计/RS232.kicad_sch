@@ -2593,7 +2593,7 @@
 		)
 		(uuid "f28c26cf-3d74-4414-adab-ac3d2b4f23bf")
 	)
-	(text "232-03  功能与装配说明【DNP】"
+	(text "232-03  工作原理与装配说明【DNP】"
 		(exclude_from_sim no)
 		(at 26 136 0)
 		(effects
@@ -2619,13 +2619,13 @@
 		)
 		(uuid "1e70d94b-9add-47e2-aec8-8f14b94112dd")
 	)
-	(text "U10：SP3232 电平转换；C43 / C44 / C46 / C47：电荷泵；C45：去耦。\nR22 / R23 / FB1：串联阻抗与滤波；CN3 引出 RS232 两路信号。\nMCU 端接 PC10 / PC11；本页全部 DNP，启用前核对外设选择与收发方向。"
+	(text "全页不装配、不出板。U10（SP3232EEN-L/TR）由 +3V3 供电，C45 去耦，C43、C44、C46、C47 用于电荷泵。\n发送路径为 PC10 → R22 → U10 → CN3 的 2 脚。接收路径为 CN3 的 1 脚 → U10 → R23 → FB1 → PC11。\nCN3 只引出 RX、TX，需另接信号参考地。PC10、PC11 与 J1 的 PD8、PD9 共用 USART2，启用时二选一。"
 		(exclude_from_sim no)
 		(at 28 146 0)
 		(effects
 			(font
 				(face "Microsoft YaHei")
-				(size 1.7 1.7)
+				(size 1.9 1.9)
 			)
 			(justify left top)
 		)
@@ -2644,7 +2644,7 @@
 		)
 		(uuid "2489aeba-4775-425c-a427-2ec0eeca1c3e")
 	)
-	(text "RS232｜备用不装配接口"
+	(text "RS232  /  串口电平转换预留【DNP】"
 		(exclude_from_sim no)
 		(at 23 25 0)
 		(effects
@@ -2888,7 +2888,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 74.93) (xy 172.72 74.93)
+			(xy 152.4 74.93) (xy 162.56 74.93)
 		)
 		(stroke
 			(width 0)

@@ -2289,6 +2289,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS_Dual_AAC"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS_Dual_AAC"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional dual transient-voltage-suppression diode, center on pin 3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_0_0"
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_0_1"
+				(polyline
+					(pts
+						(xy -6.35 1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy -6.35 -1.27) (xy -6.35 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.35 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.27) (xy -3.81 1.27) (xy -3.81 -1.27) (xy -4.318 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 1.27) (xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.302 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 1.27) (xy 1.27 -1.27) (xy 1.27 1.27) (xy 6.35 -1.27) (xy 6.35 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_Dual_AAC_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "common"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_US"
 			(pin_numbers
 				(hide yes)
@@ -5266,7 +5485,7 @@
 	)
 	(rectangle
 		(start 283.2 75.7)
-		(end 359.2 139.7)
+		(end 373 139.7)
 		(stroke
 			(width 0.254)
 			(type solid)
@@ -5325,6 +5544,18 @@
 		(uuid "2ff32fd6-1d13-45b8-9dae-0ef640be2d17")
 	)
 	(rectangle
+		(start 99 96)
+		(end 192 141)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "928d4c50-93dc-4a40-9e46-08cba68281b6")
+	)
+	(rectangle
 		(start 197.2 95.7)
 		(end 228.2 139.7)
 		(stroke
@@ -5348,7 +5579,7 @@
 		)
 		(uuid "c9e19357-c92a-4a61-ba11-6f5e50975c2d")
 	)
-	(text "485-03  自动收发方向"
+	(text "485-03  PA1 收发使能"
 		(exclude_from_sim no)
 		(at 286 135 0)
 		(effects
@@ -5361,7 +5592,7 @@
 		)
 		(uuid "6a2ec2b6-1d17-4d8f-89e4-118a5a87a005")
 	)
-	(text "485-02  收发 / 偏置 / 端接"
+	(text "485-02  收发 / 偏置"
 		(exclude_from_sim no)
 		(at 232 135 0)
 		(effects
@@ -5374,7 +5605,7 @@
 		)
 		(uuid "6b4a0d73-fb6e-4a93-a0be-d9d1458f9fd0")
 	)
-	(text "RS485 TEST POINTS"
+	(text "RS485 测试点  /  A、B、TX、RX、EN 与 GND"
 		(exclude_from_sim no)
 		(at 25.4 231.14 0)
 		(effects
@@ -5411,6 +5642,17 @@
 		)
 		(uuid "9379d438-87d3-4d1b-a432-6fa986bcf043")
 	)
+	(text "R27  120 Ω  默认装配"
+		(exclude_from_sim no)
+		(at 105 130 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "bd0e44d7-a873-4a73-81e3-3d6e73cce94f")
+	)
 	(text "485-07  工作原理与装配说明"
 		(exclude_from_sim no)
 		(at 128 153 0)
@@ -5424,7 +5666,7 @@
 		)
 		(uuid "ca987390-e836-4fb7-bff1-54de8f9bef40")
 	)
-	(text "RS485｜自动收发与备用隔离"
+	(text "RS485  /  磁编码器总线与收发控制"
 		(exclude_from_sim no)
 		(at 19 18 0)
 		(effects
@@ -5436,13 +5678,13 @@
 		)
 		(uuid "d0004a4e-dbe1-4d80-bca9-33cc0ef170d8")
 	)
-	(text "U13：SIT3485ESA，3V3 供电；CN4 引出 A/B；C50 去耦。\nR25 / R26：360Ω 偏置；R27：120Ω 端接，需按总线位置配置。\nU13.DI 接 GND，Q3 由 USART1_TX 控制 DE / RE#。\nTX 低：发送低电平；TX 高：释放总线，靠偏置恢复高电平。\nR31=330Ω 栅极串阻；R28=1k 使能串阻；R30 使能上拉；R32 TX 上拉。\n当前为共地方案；备用隔离电路不装配，不能据此认定整板隔离。\n高电平恢复速度依赖偏置、端接及线缆电容，需按实际波特率验证。"
+	(text "CN4 的 2 脚接 A，1 脚接 B。四个编码器使用独立地址，另接电源和共用参考地。\nU13 为 SIT3485ESA。R25 将 A 上拉至 +3V3，R26 将 B 下拉至 GND，两者均为 360 Ω。\nR27（120 Ω）默认装配，跨接 A、B。本板按总线端点设计，接在总线中间时不装 R27。\nD26 为 SM712，靠近 CN4 放置，3 脚接 GND。\n\nPA2 发送至 U13 的 DI，PA3 接收 RO。PA1 经 R28 控制 DE 和 /RE，R30 下拉使上电默认接收。\n发送前将 PA1 置高，等待最后一个停止位发完（TC 置位）再拉低，切回接收。\n用 TP_485_TX1、TP_485_EN1 和 TP_485_RX1 检查换向时序及编码器首字节。\n\nU11、U12、U14 不装配且不出板。U12 的 5、14 脚同接 TX，启用前须分开两路输出并复核隔离接线。"
 		(exclude_from_sim no)
 		(at 130 163 0)
 		(effects
 			(font
 				(face "Microsoft YaHei")
-				(size 1.8 1.8)
+				(size 2 2)
 			)
 			(justify left top)
 		)
@@ -5474,6 +5716,17 @@
 		)
 		(uuid "e3df33e0-db77-4143-a230-ce7254dbb3b0")
 	)
+	(text "485-08  RS485 终端电阻 / CN4 静电防护"
+		(exclude_from_sim no)
+		(at 102 99 0)
+		(effects
+			(font
+				(size 1.55 1.55)
+			)
+			(justify left top)
+		)
+		(uuid "ff310978-f1a5-4a46-b986-cb85e27efc80")
+	)
 	(junction
 		(at 181.61 87.63)
 		(diameter 0)
@@ -5485,12 +5738,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15249529-6290-4a21-9583-b3699b491658")
-	)
-	(junction
-		(at 242.57 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "26108246-1be3-418f-a1b5-7bad52adde01")
 	)
 	(junction
 		(at 172.72 87.63)
@@ -5535,12 +5782,6 @@
 		(uuid "9c319f04-c88a-4ded-8e25-bb51042ab2b8")
 	)
 	(junction
-		(at 242.57 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9e0f76fc-b6ad-415d-96c8-e3aea2d579fc")
-	)
-	(junction
 		(at 281.94 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5565,10 +5806,10 @@
 		(uuid "d4c32785-aa2f-469d-91ae-7d9f13826664")
 	)
 	(junction
-		(at 306.07 93.98)
+		(at 281.94 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d831056d-b7b5-4e59-b4cb-199ed5805ab4")
+		(uuid "efa166f8-7375-4d47-bfbb-d2522901e021")
 	)
 	(no_connect
 		(at 181.61 82.55)
@@ -5620,16 +5861,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 91.44) (xy 306.07 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09435187-bcb1-4808-b3dc-8d33533bc0b5")
-	)
-	(wire
-		(pts
 			(xy 215.9 87.63) (xy 209.55 87.63)
 		)
 		(stroke
@@ -5670,6 +5901,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 119.38) (xy 121.92 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17bd7c87-035b-4f40-b04d-1b5382153297")
+	)
+	(wire
+		(pts
 			(xy 203.2 246.38) (xy 203.2 251.46)
 		)
 		(stroke
@@ -5690,7 +5931,17 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 97.79) (xy 242.57 97.79)
+			(xy 171.45 121.92) (xy 171.45 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27ae84ef-b101-4e20-b2fc-3c8053b3b3de")
+	)
+	(wire
+		(pts
+			(xy 236.22 97.79) (xy 247.65 97.79)
 		)
 		(stroke
 			(width 0)
@@ -5730,16 +5981,6 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 109.22) (xy 306.07 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e14199c-bec9-4dff-a58f-1c861e2bb664")
-	)
-	(wire
-		(pts
 			(xy 247.65 124.46) (xy 247.65 125.73)
 		)
 		(stroke
@@ -5750,13 +5991,13 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 97.79) (xy 247.65 97.79)
+			(xy 281.94 93.98) (xy 281.94 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "39d72b1f-3389-4232-b2b7-e1027b86fc17")
+		(uuid "33781a50-b6d4-464f-b8d6-935234988bd7")
 	)
 	(wire
 		(pts
@@ -5780,13 +6021,23 @@
 	)
 	(wire
 		(pts
-			(xy 306.07 81.28) (xy 306.07 83.82)
+			(xy 302.26 90.17) (xy 281.94 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "449b46e1-42a1-4e0e-ac16-0fe82dfc17ad")
+		(uuid "4a1c0033-6147-4157-8245-c966232b0bca")
+	)
+	(wire
+		(pts
+			(xy 281.94 90.17) (xy 281.94 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bdd7641-c774-4cc4-87c3-e6eaca2ecda9")
 	)
 	(wire
 		(pts
@@ -5810,13 +6061,13 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 106.68) (xy 242.57 107.95)
+			(xy 121.92 111.76) (xy 121.92 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "55e09955-f414-4e01-bfcd-fa6c38337f1d")
+		(uuid "5eae89b4-71ea-49c5-83d6-8066cc840466")
 	)
 	(wire
 		(pts
@@ -5990,13 +6241,33 @@
 	)
 	(wire
 		(pts
-			(xy 316.23 104.14) (xy 313.69 104.14)
+			(xy 302.26 88.9) (xy 302.26 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a6fba32f-a914-48e5-ab10-ffdab49add22")
+		(uuid "9a2fc5c9-35b1-47e7-bfff-8ca1414b17b2")
+	)
+	(wire
+		(pts
+			(xy 316.23 104.14) (xy 336.55 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b39fedb-f8ad-41ee-a45e-e4764ba80cf7")
+	)
+	(wire
+		(pts
+			(xy 180.34 118.11) (xy 189.23 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f9d7715-9822-476a-b058-0dbbe64277e5")
 	)
 	(wire
 		(pts
@@ -6040,7 +6311,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 107.95) (xy 242.57 107.95)
+			(xy 236.22 107.95) (xy 247.65 107.95)
 		)
 		(stroke
 			(width 0)
@@ -6067,16 +6338,6 @@
 			(type default)
 		)
 		(uuid "b1ded55f-cb89-424d-9b5b-05e295bb2183")
-	)
-	(wire
-		(pts
-			(xy 242.57 97.79) (xy 242.57 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5a734af-4b1c-4642-9e99-e5ce70eb4072")
 	)
 	(wire
 		(pts
@@ -6130,16 +6391,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 107.95) (xy 247.65 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc885663-8a0d-48e5-8458-7c62c6453b33")
-	)
-	(wire
-		(pts
 			(xy 311.15 97.79) (xy 294.132 97.79)
 		)
 		(stroke
@@ -6160,13 +6411,13 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 104.14) (xy 336.55 104.14)
+			(xy 162.56 118.11) (xy 153.67 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d83c48d3-1104-4a88-8c28-cf0d945cc5ae")
+		(uuid "d8326738-12ec-4dbf-93e0-1221bb348435")
 	)
 	(wire
 		(pts
@@ -6187,6 +6438,16 @@
 			(type default)
 		)
 		(uuid "dc6a65a0-3282-4457-ade0-f5f57c744522")
+	)
+	(wire
+		(pts
+			(xy 293.37 93.98) (xy 318.77 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd890606-e767-49f2-8254-9d330f7b18d2")
 	)
 	(wire
 		(pts
@@ -6220,13 +6481,13 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 93.98) (xy 281.94 87.63)
+			(xy 121.92 106.68) (xy 106.68 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed190d79-050e-4e15-9d3c-59789546445f")
+		(uuid "ed3ff0e6-25af-4c7b-8a68-32c247af8d87")
 	)
 	(wire
 		(pts
@@ -6270,7 +6531,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 99.695) (xy 207.01 107.315)
+			(xy 207.01 100.33) (xy 207.01 107.315)
 		)
 		(stroke
 			(width 0)
@@ -6300,6 +6561,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 125.73) (xy 106.68 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcb4851d-bcaa-462c-92e9-e94e0d814b86")
+	)
+	(wire
+		(pts
+			(xy 302.26 81.28) (xy 309.88 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd65afa1-686f-45e9-9ba0-6c48760e1a9a")
+	)
+	(wire
+		(pts
 			(xy 285.75 104.14) (xy 285.75 125.73)
 		)
 		(stroke
@@ -6307,16 +6588,6 @@
 			(type default)
 		)
 		(uuid "fdd4bf25-51b0-4703-9236-d98b0b2e5368")
-	)
-	(wire
-		(pts
-			(xy 293.37 93.98) (xy 306.07 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fde634bd-a756-4e03-b0ca-3d5b3de6ddfc")
 	)
 	(image
 		(at 118.999 63.881)
@@ -8059,7 +8330,17 @@
 		)
 		(uuid "03a8f350-16e7-4e54-bb91-b1271fd25f7a")
 	)
-	(label "RS485B"
+	(label "MCU_RS485_TX"
+		(at 243.84 93.98 90)
+		(effects
+			(font
+				(size 0.94 0.94)
+			)
+			(justify left bottom)
+		)
+		(uuid "26bd43de-7317-4151-aee4-350f007e148a")
+	)
+	(label "RS485A"
 		(at 207.01 133.985 0)
 		(effects
 			(font
@@ -8069,7 +8350,17 @@
 		)
 		(uuid "297966c9-6dc6-4762-9531-585c081aefe6")
 	)
-	(label "RS485_RX"
+	(label "RS485A"
+		(at 106.68 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4001611d-4b7d-4c4b-8bd9-218421a2a17b")
+	)
+	(label "MCU_RS485_RXD"
 		(at 147.32 251.46 0)
 		(effects
 			(font
@@ -8089,11 +8380,11 @@
 		)
 		(uuid "4e99c8cb-b502-4968-b610-b8ccd79a8e3b")
 	)
-	(label "RS485_RX"
-		(at 298.45 97.79 0)
+	(label "MCU_RS485_RXD"
+		(at 295.91 97.79 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 0.96 0.96)
 			)
 			(justify left bottom)
 		)
@@ -8109,8 +8400,8 @@
 		)
 		(uuid "557134fb-769c-4ef4-a16b-fdd0d238889a")
 	)
-	(label "RS485A"
-		(at 207.01 99.695 0)
+	(label "RS485B"
+		(at 207.01 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8139,15 +8430,25 @@
 		)
 		(uuid "98c2b420-7a9d-435f-bad1-f6d2f7a3a041")
 	)
-	(label "RS485_TX"
-		(at 325.12 104.14 0)
+	(label "MCU_RS485_TX"
+		(at 316.23 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b72d4053-438b-4bbf-86bf-9c14ee44e186")
+		(uuid "98d15d17-a58e-4608-853d-35d0d33b9a13")
+	)
+	(label "RS485A"
+		(at 153.67 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "999c037f-f14b-4f21-9601-bdf6cd923a7f")
 	)
 	(label "RS485A"
 		(at 203.2 251.46 0)
@@ -8169,17 +8470,27 @@
 		)
 		(uuid "d94ab396-6e04-47c4-8b06-94bd16d04516")
 	)
-	(label "RS485_TX"
+	(label "MCU_RS485_TX"
 		(at 209.55 69.85 0)
+		(effects
+			(font
+				(size 0.86 0.86)
+			)
+			(justify left bottom)
+		)
+		(uuid "daebe6e3-4e2d-444b-b451-8a02f5898537")
+	)
+	(label "RS485B"
+		(at 106.68 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "daebe6e3-4e2d-444b-b451-8a02f5898537")
+		(uuid "e213fab1-faaa-4754-bb86-c4112713c5ad")
 	)
-	(label "RS485_TX"
+	(label "MCU_RS485_TX"
 		(at 35.56 251.46 0)
 		(effects
 			(font
@@ -8189,11 +8500,21 @@
 		)
 		(uuid "e6ed6bbd-04e1-4c05-8081-b0baae1e7ab0")
 	)
-	(label "RS485_RX"
-		(at 168.275 74.93 0)
+	(label "RS485B"
+		(at 189.23 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6fb422e-03e4-4723-92f6-fed43a163d9e")
+	)
+	(label "MCU_RS485_RXD"
+		(at 168.275 74.93 0)
+		(effects
+			(font
+				(size 0.96 0.96)
 			)
 			(justify left bottom)
 		)
@@ -8221,8 +8542,52 @@
 			)
 		)
 	)
+	(global_label "GND"
+		(shape passive)
+		(at 171.45 127 270)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify right)
+		)
+		(uuid "483273aa-9d2d-4529-8d90-3220ea7c7eef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 309.88 81.28 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "df7d6e96-305d-4628-a68c-5ba57bc377e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 309.88 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(hierarchical_label "MCU_RS485_TX"
-		(shape output)
+		(shape input)
 		(at 221.615 74.93 90)
 		(effects
 			(font
@@ -8244,7 +8609,7 @@
 		(uuid "90284949-d7cd-406a-ae60-2c35dcb721e3")
 	)
 	(hierarchical_label "MCU_RS485_TX"
-		(shape output)
+		(shape input)
 		(at 344.17 104.14 0)
 		(effects
 			(font
@@ -8275,6 +8640,17 @@
 			(justify right)
 		)
 		(uuid "e4534502-6687-42c6-801e-f6a33160773f")
+	)
+	(hierarchical_label "MCU_RS485_DE"
+		(shape input)
+		(at 318.77 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ffcee902-7608-4a4b-9dbd-86a7d9374c4a")
 	)
 	(symbol
 		(lib_id "power:GNDS")
@@ -8437,7 +8813,7 @@
 	)
 	(symbol
 		(lib_id "AF0603JR-0710KL:AF0603JR-0710KL")
-		(at 306.07 88.9 180)
+		(at 302.26 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8447,7 +8823,7 @@
 		(dnp no)
 		(uuid "23975502-3214-4373-97fd-3211fc0d6963")
 		(property "Reference" "R30"
-			(at 303.276 88.138 90)
+			(at 299.466 85.598 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8456,8 +8832,8 @@
 				)
 			)
 		)
-		(property "Value" "AF0603JR-0710KL"
-			(at 308.61 88.265 90)
+		(property "Value" "10k"
+			(at 304.8 85.725 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8467,7 +8843,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8478,7 +8854,7 @@
 			)
 		)
 		(property "Datasheet" "http://file.elecfans.com/web2/M00/1B/83/pYYBAGGE2CeAIEB6AA6mEHflMUc437.pdf"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8489,7 +8865,7 @@
 			)
 		)
 		(property "Description" "Chip SMD Resistors, 10 kΩ, 100 mW, 0.05, Thick Film, 0603"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8500,7 +8876,7 @@
 			)
 		)
 		(property "MPN" "AF0603JR-0710KL"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8511,7 +8887,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8522,7 +8898,7 @@
 			)
 		)
 		(property "body_length" "1.6 mm"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8533,7 +8909,7 @@
 			)
 		)
 		(property "body_width" "0.8 mm"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8544,7 +8920,7 @@
 			)
 		)
 		(property "case_code_imperial" "0603"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8555,7 +8931,7 @@
 			)
 		)
 		(property "composition" "Thick Film"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8566,7 +8942,7 @@
 			)
 		)
 		(property "grade" "AEC-Q200"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8577,7 +8953,7 @@
 			)
 		)
 		(property "height" "0.022 in"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8588,7 +8964,7 @@
 			)
 		)
 		(property "height_overall" "0.45 mm"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8599,7 +8975,7 @@
 			)
 		)
 		(property "huaqiu_pn" "G6606958"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8610,7 +8986,7 @@
 			)
 		)
 		(property "lead_free" "Lead Free"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8621,7 +8997,7 @@
 			)
 		)
 		(property "mount" "SMT"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8632,7 +9008,7 @@
 			)
 		)
 		(property "number_of_terminations" "2"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8643,7 +9019,7 @@
 			)
 		)
 		(property "operating_temperature" "-55 °C"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8654,7 +9030,7 @@
 			)
 		)
 		(property "overload_voltage" "75 V"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8665,7 +9041,7 @@
 			)
 		)
 		(property "package" "0603"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8676,7 +9052,7 @@
 			)
 		)
 		(property "packaging" "Tape and Reel"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8687,7 +9063,7 @@
 			)
 		)
 		(property "pins" "2"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8698,7 +9074,7 @@
 			)
 		)
 		(property "power_dissipation" "100 mW"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8709,7 +9085,7 @@
 			)
 		)
 		(property "power_rating" "100 mW"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8720,7 +9096,7 @@
 			)
 		)
 		(property "resistance" "10 kΩ"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8731,7 +9107,7 @@
 			)
 		)
 		(property "temperature_coefficient" "100 ppm/°C"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8742,7 +9118,7 @@
 			)
 		)
 		(property "tolerance" "0.05"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8753,7 +9129,7 @@
 			)
 		)
 		(property "type" "厚膜电阻"
-			(at 306.07 88.9 0)
+			(at 302.26 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9708,107 +10084,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_US")
-		(at 320.04 104.14 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "38aebeb1-0cf7-41e0-93b3-82defccdad9d")
-		(property "Reference" "R31"
-			(at 320.04 100.965 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "330"
-			(at 320.04 107.315 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 320.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 320.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 320.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 320.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W"
-			(at 320.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a20d24fb-318e-48c0-8469-489279af901b")
-		)
-		(pin "2"
-			(uuid "05e23ccd-c913-402d-a52d-19b09c24add3")
-		)
-		(instances
-			(project "GD32F303VET6_4Motor_Control"
-				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
-					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GNDS")
 		(at 247.65 128.27 0)
 		(unit 1)
@@ -10045,84 +10320,6 @@
 			(project ""
 				(path "/9429215c-9ac0-4ad5-9375-deb9c999ec0e"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 243.84 93.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4d1430c9-9022-4957-9c10-1c981369769f")
-		(property "Reference" "#PWR076"
-			(at 243.84 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 243.84 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 243.84 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 243.84 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e8f9c73-4525-4261-bc45-07b98b7af064")
-		)
-		(instances
-			(project "GD32F303VET6_4Motor_Control"
-				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
-					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -10941,6 +11138,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS_Dual_AAC")
+		(at 171.45 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d66c88a-5c55-4ebf-9ad2-1691437fc74a")
+		(property "Reference" "D26"
+			(at 171.45 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Value" "SM712-02HTG"
+			(at 171.45 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Description" "Asymmetric RS485 TVS; pin 3 common ground"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "MPN" "SM712-02HTG"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 171.45 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a91fa842-5e51-44cb-bbbd-264185cad827")
+		)
+		(pin "2"
+			(uuid "e642071f-2739-4f62-b1eb-337c4e8f02ea")
+		)
+		(pin "3"
+			(uuid "d5ea7d00-b0a5-42a5-b427-e414ebaff117")
+		)
+		(instances
+			(project "GD32F303VET6_4Motor_Control"
+				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 241.935 113.03 180)
 		(unit 1)
@@ -11012,245 +11313,6 @@
 			(project "GD32F303VET6_4Motor_Control"
 				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
 					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CJ3134K:MOS-N-1G2S3D-3")
-		(at 308.61 104.14 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8ebfdabd-43f9-4b38-80b2-5d4fb230b066")
-		(property "Reference" "Q3"
-			(at 302.895 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "CJ3134K"
-			(at 302.895 105.4099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "kicad_api_lib:CJ3134K"
-			(at 303.53 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://file.elecfans.com/web1/M00/8D/25/o4YBAFyivJ-AdbciAA7t0bK0Xso059.pdf"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "类型:N沟道;漏源电压(Vdss):20V;连续漏极电流(Id):750mA;功率(Pd):350mW;导通电阻(RDS(on)@Vgs,Id):380mΩ@4.5V,650mA;"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CJ3134K"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "JSCJ"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "breakdown_voltage" "20 V"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "drain-source_on_resistance" "380 mΩ"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "drain_to_source_voltage" "20 V"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "gate_source_threshold_voltage" "1.1 V"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "huaqiu_pn" "G14554374"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "mount" "SMT"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "package" "SOT-23"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "packaging" "8000pcs"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "power_dissipation" "350 mW"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "threshold_voltage" "1.1 V"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "transistor_type" "N沟道"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "type" "N沟道"
-			(at 308.61 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "26e6390d-0e8a-453c-a55a-022ac086bfca")
-		)
-		(pin "2"
-			(uuid "57093986-4a6f-4a4e-a5cc-6fbc372b3326")
-		)
-		(pin "3"
-			(uuid "1b9844d5-5199-456d-a5af-cf61d16e55b3")
-		)
-		(instances
-			(project "GD32F303VET6_4Motor_Control"
-				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
-					(reference "Q3")
 					(unit 1)
 				)
 			)
@@ -11334,7 +11396,7 @@
 	)
 	(symbol
 		(lib_id "CRCW0603120RFKEA:CRCW0603120RFKEA")
-		(at 242.57 101.6 0)
+		(at 121.92 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11344,7 +11406,7 @@
 		(dnp no)
 		(uuid "a2c2a655-3083-4d99-9996-2dea564f73bf")
 		(property "Reference" "R27"
-			(at 242.824 99.568 0)
+			(at 124.46 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11354,8 +11416,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CRCW0603120RFKEA"
-			(at 230.505 101.6 0)
+		(property "Value" "120R"
+			(at 127 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11365,7 +11427,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11376,7 +11438,7 @@
 			)
 		)
 		(property "Datasheet" "https://file1.elecfans.com/web2/M00/E2/2C/wKgZomY7NNeAIU1ZAAGwxRxsb_s124.pdf"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11387,7 +11449,7 @@
 			)
 		)
 		(property "Description" "Chip SMD Resistors, 120 Ω, 100 mW, 1 %, Thick Film, 0603"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11398,7 +11460,7 @@
 			)
 		)
 		(property "MPN" "CRCW0603120RFKEA"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11409,7 +11471,7 @@
 			)
 		)
 		(property "Manufacturer" "Vishay"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11420,7 +11482,7 @@
 			)
 		)
 		(property "body_length" "1.55 mm"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11431,7 +11493,7 @@
 			)
 		)
 		(property "body_width" "850 µm"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11442,7 +11504,7 @@
 			)
 		)
 		(property "case_code_imperial" "0603"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11453,7 +11515,7 @@
 			)
 		)
 		(property "composition" "Thick Film"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11464,7 +11526,7 @@
 			)
 		)
 		(property "contact_plating" "Tin"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11475,7 +11537,7 @@
 			)
 		)
 		(property "depth" "850 µm"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11486,7 +11548,7 @@
 			)
 		)
 		(property "grade" "AEC-Q200"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11497,7 +11559,7 @@
 			)
 		)
 		(property "height" "450 µm"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11508,7 +11570,7 @@
 			)
 		)
 		(property "huaqiu_pn" "G0017658"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11519,7 +11581,7 @@
 			)
 		)
 		(property "lead_free" "Lead Free"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11530,7 +11592,7 @@
 			)
 		)
 		(property "military_standard" "Not"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11541,7 +11603,7 @@
 			)
 		)
 		(property "mount" "Surface Mount"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11552,7 +11614,7 @@
 			)
 		)
 		(property "number_of_terminations" "2"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11563,7 +11625,7 @@
 			)
 		)
 		(property "operating_temperature" "-55 °C"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11574,7 +11636,7 @@
 			)
 		)
 		(property "overload_voltage" "100 V"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11585,7 +11647,7 @@
 			)
 		)
 		(property "package" "0603"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11596,7 +11658,7 @@
 			)
 		)
 		(property "package_quantity" "10"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11607,7 +11669,7 @@
 			)
 		)
 		(property "packaging" "Tape and Reel"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11618,7 +11680,7 @@
 			)
 		)
 		(property "power_dissipation" "100 mW"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11629,7 +11691,7 @@
 			)
 		)
 		(property "power_rating" "100 mW"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11640,7 +11702,7 @@
 			)
 		)
 		(property "radiation_hardening" "No"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11651,7 +11713,7 @@
 			)
 		)
 		(property "reach_svhc_compliant" "Unknown"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11662,7 +11724,7 @@
 			)
 		)
 		(property "resistance" "120 Ω"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11673,7 +11735,7 @@
 			)
 		)
 		(property "technology" "厚膜"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11684,7 +11746,7 @@
 			)
 		)
 		(property "temperature_coefficient" "100 ppm/°C"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11695,7 +11757,7 @@
 			)
 		)
 		(property "terminal_pitch" "1.25 mm"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11706,7 +11768,7 @@
 			)
 		)
 		(property "termination" "SMD"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11717,7 +11779,7 @@
 			)
 		)
 		(property "tolerance" "1 %"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11728,7 +11790,7 @@
 			)
 		)
 		(property "type" "厚膜电阻"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11739,7 +11801,7 @@
 			)
 		)
 		(property "voltage_rating" "75 V"
-			(at 242.57 101.6 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12443,84 +12505,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 306.07 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cbc79c96-f96d-4a67-9a7d-915f282c43fc")
-		(property "Reference" "#PWR079"
-			(at 306.07 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 306.07 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 306.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 306.07 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1bd2c522-8b91-4ddf-96b2-0d413056f447")
-		)
-		(instances
-			(project "GD32F303VET6_4Motor_Control"
-				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 158.75 81.28 180)
 		(unit 1)
@@ -12750,84 +12734,6 @@
 			(project "GD32F303VET6_4Motor_Control"
 				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
 					(reference "#PWR073")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 306.07 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e9d046d7-663d-4384-9786-f453b55f7549")
-		(property "Reference" "#PWR080"
-			(at 306.07 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 306.07 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 306.07 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 306.07 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 306.07 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2623241-abca-4602-a23a-99cb218c9e98")
-		)
-		(instances
-			(project "GD32F303VET6_4Motor_Control"
-				(path "/54005433-e3aa-4693-8f75-bb73943288d3/0c884452-aecc-4e2c-81cc-965ac67a1a2e"
-					(reference "#PWR080")
 					(unit 1)
 				)
 			)

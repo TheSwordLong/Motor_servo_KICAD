@@ -53,13 +53,13 @@
 		)
 		(uuid "a5d35315-5014-467d-b623-e706d4e980a6")
 	)
-	(text "POWER：24V 输入、5V / 3V3、电源指示、Earth。\nMCU_Core：主控、时钟、复位、SWD、SPI Flash。\nMotor_Comm：四路 PWM、DIR、BRAKE、FG。\n新增 MOT-08：PA15 可编程 LED，低电平亮。\nUSB_TTL_CH340：串口桥、原生 USB、供电汇合。\nCH340 使用 USART2：PD8 TX / PD9 RX。\nRS485：USART1 自动收发，共地接口。\nCAN / RS232：保留电路，当前不装配。\nWiFi_OTA：备用不装配，USART0 / PA9、PA10。\n\n实线：功能分区；虚线：备用 DNP。\n具体装配及 PCB 排除状态以元件属性为准。\n注释说明当前接线，不代表电气验收通过。"
+	(text "主控与电机\nMCU_Core    U7 负责四轴控制，U8 接 SPI0。\nMotor_Comm    CN5～CN8 依次连接电机 1～4。\nPD11 控制 PWM 使能，PA15 控制状态灯 D21。\n电机轴每转一圈，FG 输出 6 个脉冲。\n\n通信接口\nJ1    CH340N 转串口，连接 USART2（PD8、PD9）。\nJ2    主控原生 USB，PA8 控制上拉，PC1 检测 VBUS。\nCN4    编码器共用 RS485，PA1 切换收发方向。\n本板按总线端点装配，R27 为 120 Ω。\n\n装配范围\nCN2、CN3 和 WiFi_OTA 为备用功能，均不出板。\n电机 5～8 路及隔离电源、隔离通信支路不出板。\nDNP 表示默认不装。FG 的 C72～C75 保留焊盘。\n各路 DIR 和 BRAKE 指示灯显示控制命令，实际转速由 FG 反馈。"
 		(exclude_from_sim no)
 		(at 270 27 0)
 		(effects
 			(font
 				(face "Microsoft YaHei")
-				(size 1.8 1.8)
+				(size 2.1 2.1)
 			)
 			(justify left top)
 		)
@@ -78,13 +78,13 @@
 		)
 		(uuid "18f98203-bbbb-4d64-b881-bc63bac00396")
 	)
-	(text "24V → BOARD_5V_RAW → +5V → +3V3。\nUSB1_VBUS / USB2_VBUS 经各自 LM66100 汇入 +5V。\n四路电机合计最大电流按 3A；控制与电机共地。\nEarth 为机壳 / 金属安装板网络，是否连接 PE 由整机接线决定。"
+	(text "CN1 输入 24 V，经 F1 分至四路电机与 U1。四路电机合计最大电流按 3 A 设计。\nU1 降压后经 U5 接入 +5V。J1、J2 分别经 U24、U25 接入同一电源，再由 U6 产生 +3V3。\n仅接 USB 时，逻辑电路可取电，电机端无 24 V 供电。电机和控制电路共用 GND。\nH1～H4 与 USB 外壳接 Earth，FB2 将 Earth 与 GND 直流连通。金属板是否接 PE 取决于整机接线。"
 		(exclude_from_sim no)
 		(at 25 187 0)
 		(effects
 			(font
 				(face "Microsoft YaHei")
-				(size 1.8 1.8)
+				(size 2 2)
 			)
 			(justify left top)
 		)
@@ -116,7 +116,7 @@
 		)
 		(uuid "b454c203-a8e4-4484-b685-96db2449d6ef")
 	)
-	(text "SYS-03  功能目录与装配状态"
+	(text "SYS-03  接口分配与装配说明"
 		(exclude_from_sim no)
 		(at 268 17 0)
 		(effects
@@ -129,7 +129,7 @@
 		)
 		(uuid "ef655e99-faaf-444a-b4ca-65badbb6d95c")
 	)
-	(text "GD32F303 四路电机控制板\n系统功能目录"
+	(text "GD32F303 四路电机控制板\nV2.1  系统总览"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -140,14 +140,6 @@
 			(justify left top)
 		)
 		(uuid "f86e13e7-7d04-46b1-8671-7429ed527df3")
-	)
-	(no_connect
-		(at 163.83 138.43)
-		(uuid "cb80e9c3-bc66-42ff-af39-9e19dd2f897a")
-	)
-	(no_connect
-		(at 194.31 138.43)
-		(uuid "e9957eda-e239-4e3c-8d85-b8edafed4924")
 	)
 	(wire
 		(pts
@@ -171,13 +163,13 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 140.97) (xy 163.83 143.51)
+			(xy 163.83 138.43) (xy 194.31 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "305adc6f-f9c8-4aef-a579-beed835b5ce6")
+		(uuid "5ca09594-fe36-4bd9-855e-6deee7ddef52")
 	)
 	(wire
 		(pts
@@ -201,13 +193,23 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 140.97) (xy 194.31 143.51)
+			(xy 163.83 143.51) (xy 194.31 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd651343-b5c0-4df0-9fbe-bc4d70ba1c79")
+		(uuid "b89c88e3-e252-4222-8f5d-04f87cd78169")
+	)
+	(wire
+		(pts
+			(xy 163.83 140.97) (xy 194.31 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6069c50-e138-4393-bf52-f7a247510be2")
 	)
 	(sheet
 		(at 194.31 135.89)
@@ -256,8 +258,8 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_RS485_TX" output
-			(at 194.31 143.51 180)
+		(pin "MCU_RS485_TX" input
+			(at 194.31 140.97 180)
 			(uuid "2c0645b2-6111-4372-a712-6f518c34445b")
 			(effects
 				(font
@@ -267,7 +269,7 @@
 			)
 		)
 		(pin "MCU_RS485_RXD" output
-			(at 194.31 140.97 180)
+			(at 194.31 143.51 180)
 			(uuid "7704ce86-e866-45dd-b4e9-485de7653bb4")
 			(effects
 				(font
@@ -387,7 +389,7 @@
 			)
 		)
 		(pin "MCU_RS232_TX1" input
-			(at 194.31 127 180)
+			(at 194.31 124.46 180)
 			(uuid "7f2612da-1c0e-4e27-ac7a-227a167ebcaa")
 			(effects
 				(font
@@ -397,7 +399,7 @@
 			)
 		)
 		(pin "MCU_RS232_RX1" output
-			(at 194.31 124.46 180)
+			(at 194.31 127 180)
 			(uuid "bb336b8f-abaf-48ef-948c-5c2789220184")
 			(effects
 				(font
