@@ -1,2 +1,3 @@
 # Preserve exact delivered bytes so the published SHA256 manifest stays valid.
 /02_生产与采购/打板文件与BOM/** -text
+/01_硬件设计/GD32F303VET6_4Motor_Control.kicad_pcb -text
